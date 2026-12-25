@@ -1,0 +1,195 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>JobPilot dashboard</title>
+  <link rel="icon" href="icons/icon48.png">
+  <link rel="stylesheet" href="ui.css">
+  <style>
+    header { background: #0f172a; color: #fff; padding: 10px 20px; display: flex; align-items: center; gap: 16px; position: sticky; top: 0; z-index: 5; }
+    header h1 { margin: 0; font-size: 18px; }
+    nav { display: flex; gap: 4px; }
+    nav a { color: #cbd5e1; padding: 6px 12px; border-radius: 7px; }
+    nav a.on, nav a:hover { background: #1e293b; color: #fff; text-decoration: none; }
+    main { max-width: 1180px; margin: 18px auto; padding: 0 16px; }
+    .filters { display: grid; grid-template-columns: 1.3fr 1.6fr 1fr 1fr 110px auto; gap: 8px; align-items: end; }
+    .filters label { margin-top: 0; }
+    .jobcard { display: flex; gap: 12px; align-items: flex-start; }
+    .jobcard .actions { display: flex; flex-direction: column; gap: 4px; }
+    .profiles { display: grid; grid-template-columns: 240px 1fr; gap: 16px; }
+    .plist .item { padding: 8px 10px; border-radius: 8px; cursor: pointer; border: 1px solid transparent; }
+    .plist .item.on { background: #eff6ff; border-color: #bfdbfe; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+    .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 14px; }
+    .group h3 { margin-top: 14px; }
+    .co { display: grid; grid-template-columns: 26px 1.2fr 1fr 1.6fr auto; gap: 8px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+    .ok { color: var(--good); } .err { color: var(--bad); }
+    dialog { border: none; border-radius: 12px; padding: 0; width: min(860px, 94vw); box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+    dialog::backdrop { background: rgba(15,23,42,.5); }
+    dialog .body { padding: 16px; }
+    #tailorText { height: 52vh; font: 12.5px/1.45 ui-monospace, Menlo, Consolas, monospace; }
+    .stat { font-size: 22px; font-weight: 800; }
+  </style>
+</head>
+<body>
+<header>
+  <img src="icons/icon48.png" width="28" height="28" alt="">
+  <h1>JobPilot</h1>
+  <nav>
+    <a href="#jobs" data-tab="jobs">Jobs</a>
+    <a href="#profiles" data-tab="profiles">CV profiles</a>
+    <a href="#companies" data-tab="companies">Companies</a>
+    <a href="#portals" data-tab="portals">Job portals</a>
+    <a href="#tracker" data-tab="tracker">Tracker</a>
+    <a href="ai.html">AI review</a>
+    <a href="#settings" data-tab="settings">Settings</a>
+  </nav>
+  <div class="grow"></div>
+  <span id="hdrInfo" class="small" style="color:#94a3b8"></span>
+  <button id="checkNow" class="primary">Check now</button>
+</header>
+<div class="progress hidden" id="prog"><div></div></div>
+
+<main>
+  <!-- JOBS -->
+  <section id="tab-jobs" class="tab">
+    <div class="card filters">
+      <div><label>Match with CV</label><select id="fProfile"></select></div>
+      <div><label>Search title / company / skill</label><input id="fText" placeholder="e.g. llm, bengaluru, OpenAI"></div>
+      <div><label>Company</label><select id="fCompany"></select></div>
+      <div><label>Location contains</label><input id="fLoc" placeholder="India, Remote…"></div>
+      <div><label>Min score <span id="fMinV" class="hint"></span></label><input id="fMin" type="range" min="0" max="100" step="5" value="40"></div>
+      <div><label style="display:flex;gap:6px;align-items:center;font-weight:400"><input id="fNew" type="checkbox" style="width:auto"> New only</label>
+        <label style="display:flex;gap:6px;align-items:center;font-weight:400;margin-top:2px" title="Show jobs outside your CV's cities/countries too"><input id="fAnyLoc" type="checkbox" style="width:auto"> Other locations</label></div>
+    </div>
+    <div class="row" style="margin:10px 2px"><span id="jobCount" class="muted"></span></div>
+    <div id="jobList" class="list"></div>
+    <div class="row" style="justify-content:center;margin:12px"><button id="more" class="hidden">Show more</button></div>
+  </section>
+
+  <!-- PROFILES -->
+  <section id="tab-profiles" class="tab hidden">
+    <div class="profiles">
+      <div class="card">
+        <div class="row"><h2 class="grow" style="margin:0">Your CVs</h2><button class="small primary" id="addProfile">+ New</button></div>
+        <p class="muted small">Make one CV per kind of role (e.g. “GenAI engineer”, “Backend”). Each job is scored against the CV you pick, and JobPilot tells you which CV fits best.</p>
+        <div id="plist" class="plist"></div>
+      </div>
+      <div class="card" id="editor">
+        <div class="row">
+          <input id="pName" style="font-size:15px;font-weight:700;max-width:360px" placeholder="Profile name">
+          <div class="grow"></div>
+          <button id="pActive" class="small">Set as active</button>
+          <button id="pDup" class="small">Duplicate</button>
+          <button id="pDel" class="small danger">Delete</button>
+          <button id="pSave" class="primary">Save</button>
+        </div>
+        <div class="grid2">
+          <div>
+            <label>Target roles <span class="hint">(comma separated, most important first)</span></label>
+            <input id="pRoles" placeholder="GenAI Engineer, AI Engineer, Machine Learning Engineer">
+          </div>
+          <div>
+            <label>Location <span class="hint">(leave both empty to see jobs anywhere)</span></label>
+            <div class="row" style="flex-wrap:nowrap">
+              <input id="pCities" placeholder="Cities: Bengaluru, Hyderabad, Pune" title="Only jobs in these cities (Bangalore = Bengaluru, Gurgaon = Gurugram…)">
+              <input id="pCountries" placeholder="Countries: India" style="max-width:150px" title="Only jobs in these countries. With cities set, used for remote jobs.">
+            </div>
+            <label style="display:flex;gap:6px;align-items:center;font-weight:400;margin-top:4px"><input id="pRemote" type="checkbox" style="width:auto"> Also include remote jobs open to these countries</label>
+          </div>
+        </div>
+        <label>CV text <span class="hint">upload a PDF / TXT, or paste</span></label>
+        <div class="row" style="margin-bottom:6px"><input type="file" id="pFile" accept=".pdf,.txt,.md" style="width:auto"><span id="pFileInfo" class="muted small"></span></div>
+        <textarea id="pCv" rows="10" placeholder="Paste your CV here…"></textarea>
+        <label>Keywords found in this CV <span class="hint">(click one to remove it)</span></label>
+        <div id="pKw"></div>
+        <div class="grid3">
+          <div><label>Extra keywords <span class="hint">(skills not detected)</span></label><input id="pExtra" placeholder="vLLM, Ollama, Streamlit"></div>
+          <div><label>Exclude titles with <span class="hint">(lowers score)</span></label><input id="pExclude" placeholder="Principal, Director, Intern"></div>
+          <div><label>One-line summary <span class="hint">(used in tailored CVs)</span></label><input id="pSummary" placeholder="AI engineer, 3 years building LLM apps"></div>
+        </div>
+        <h3 style="margin-top:16px">Details for filling application forms</h3>
+        <div class="grid3" id="pPersonal"></div>
+        <label>Short cover note <span class="hint">(filled into “cover letter / why us” boxes, optional)</span></label>
+        <textarea id="pCover" rows="3"></textarea>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPANIES -->
+  <section id="tab-companies" class="tab hidden">
+    <div class="card">
+      <div class="row"><h2 class="grow" style="margin:0">Company watch list</h2><span class="muted small" id="coSummary"></span></div>
+      <p class="muted small">Companies with a public job feed are checked automatically. “Careers page” companies have no public feed, so the button opens their careers search for your role.</p>
+      <div id="coList"></div>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <h2>Add a company</h2>
+      <p class="muted small">Find the job-board name in the company's careers URL: <code>boards.greenhouse.io/<b>name</b></code>, <code>jobs.lever.co/<b>name</b></code>, <code>jobs.ashbyhq.com/<b>name</b></code>, <code>apply.workable.com/<b>name</b></code>, <code>jobs.smartrecruiters.com/<b>Name</b></code>. Otherwise choose “Careers page link”.</p>
+      <div class="row">
+        <input id="nName" placeholder="Company name" style="max-width:200px">
+        <select id="nProv" style="max-width:190px"></select>
+        <input id="nSlug" placeholder="board name, or careers URL (use {q} for role)" class="grow">
+        <button id="nTest">Test</button>
+        <button id="nAdd" class="primary">Add</button>
+      </div>
+      <div id="nResult" class="small" style="margin-top:6px"></div>
+    </div>
+  </section>
+
+  <!-- PORTALS -->
+  <section id="tab-portals" class="tab hidden">
+    <div class="card">
+      <h2>Search job portals with your CV's roles</h2>
+      <p class="muted small">One click opens a prefilled search. You browse and apply yourself (JobPilot never scrapes or automates these sites). On any job page, open the JobPilot popup and press “Score &amp; save this job”.</p>
+      <div id="portalGrid"></div>
+    </div>
+  </section>
+
+  <!-- TRACKER -->
+  <section id="tab-tracker" class="tab hidden">
+    <div class="row" style="margin-bottom:10px" id="trStats"></div>
+    <div class="card">
+      <div class="row"><h2 class="grow" style="margin:0">Applications</h2><select id="trFilter" style="width:160px"></select><button id="trCsv" class="small">Export CSV</button></div>
+      <table style="margin-top:8px">
+        <thead><tr><th>Job</th><th>Score</th><th>Status</th><th>Saved</th><th>Applied</th><th>Notes</th><th></th></tr></thead>
+        <tbody id="trBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section id="tab-settings" class="tab hidden">
+    <div class="card" style="max-width:640px">
+      <h2>Settings</h2>
+      <label>Daily check time <span class="hint">(Chrome must be running; if it's closed, the check runs the next time it's open)</span></label>
+      <select id="sHour" style="max-width:160px"></select>
+      <div class="muted small" id="sNext"></div>
+      <label style="display:flex;gap:6px;align-items:center;font-weight:400"><input id="sNotify" type="checkbox" style="width:auto"> Show a notification when new matching jobs appear</label>
+      <label>Keep openings scoring at least <span class="hint">(lower = more jobs stored)</span></label>
+      <input id="sMin" type="number" min="0" max="100" style="max-width:100px">
+      <div class="row" style="margin-top:14px"><button id="sSave" class="primary">Save settings</button></div>
+      <h3 style="margin-top:20px">Backup</h3>
+      <div class="row"><button id="sExport">Export all data</button><label class="btn" style="margin:0;font-weight:400">Import<input type="file" id="sImport" accept=".json" class="hidden"></label><button id="sReset" class="danger">Reset everything</button></div>
+    </div>
+  </section>
+</main>
+
+<dialog id="tailorDlg">
+  <div class="body">
+    <div class="row"><h2 class="grow" style="margin:0" id="tailorTitle">CV for this job</h2><button id="tailorClose" class="small">Close</button></div>
+    <div class="row small" style="margin:8px 0">Base CV: <select id="tailorBase" style="width:220px"></select><span id="tailorScore"></span></div>
+    <textarea id="tailorText"></textarea>
+    <div class="row" style="margin-top:8px">
+      <button id="tailorCopy">Copy</button>
+      <button id="tailorDl">Download .txt</button>
+      <button id="tailorSave" class="primary">Save as new CV profile</button>
+      <span class="muted small grow">Keyword based: it reorders your skills for this job and lists gaps. It never invents experience.</span>
+    </div>
+  </div>
+</dialog>
+
+<script src="vendor/pdf.min.js"></script>
+<script type="module" src="dashboard.js"></script>
+</body>
+</html>

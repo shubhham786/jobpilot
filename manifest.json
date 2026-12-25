@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "JobPilot – CV-matched job finder",
+  "short_name": "JobPilot",
+  "version": "2.0.0",
+  "description": "Checks 50+ company career boards daily, scores openings against your CVs, tailors a CV per job, reviews jobs with Gemini, tracks applications and fills forms.",
+  "action": { "default_popup": "popup.html", "default_title": "JobPilot" },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "permissions": ["storage", "unlimitedStorage", "alarms", "notifications", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://boards-api.greenhouse.io/*",
+    "https://api.lever.co/*",
+    "https://api.ashbyhq.com/*",
+    "https://apply.workable.com/*",
+    "https://api.smartrecruiters.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="ui.css">
+  <style>
+    body { width: 400px; padding: 12px; }
+    section { margin-top: 10px; }
+    .result { margin-top: 8px; }
+    .pbtns button { font-size: 12px; padding: 4px 8px; }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <img src="icons/icon48.png" width="26" height="26" alt="">
+    <h1 class="grow" style="margin:0">JobPilot</h1>
+    <select id="profile" style="width:170px" title="Active CV profile"></select>
+  </div>
+
+  <div id="noProfile" class="card hidden" style="margin-top:10px">
+    <b>Start here:</b> create a CV profile (paste or upload your CV, add target roles).
+    <div style="margin-top:8px"><button class="primary" id="createProfile">Create CV profile</button></div>
+  </div>
+
+  <section class="card">
+    <h3>This page</h3>
+    <div class="row">
+      <button id="scorePage" class="primary">Score &amp; save this job</button>
+      <button id="aiReview" class="primary">AI review</button>
+      <button id="fillForm">Fill application form</button>
+      <button id="markApplied">Mark applied</button>
+    </div>
+    <div id="pageResult" class="result small"></div>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <h3 class="grow" style="margin:0">Top matches</h3>
+      <button id="checkNow" class="small">Check now</button>
+    </div>
+    <div class="progress hidden" id="prog"><div></div></div>
+    <div id="checkInfo" class="muted small" style="margin:4px 0 6px"></div>
+    <div id="top" class="list"></div>
+  </section>
+
+  <section class="card">
+    <h3>Search job portals <span class="muted small" id="portalRole"></span></h3>
+    <div id="portals" class="row pbtns"></div>
+  </section>
+
+  <div class="row" style="margin-top:10px">
+    <button id="openDash" class="grow" style="justify-content:center">Open dashboard (all jobs, CVs, tracker)</button>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
