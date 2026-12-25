@@ -6,24 +6,24 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 1084,
-    "totalMs": 1711,
+    "firstMs": 1061,
+    "totalMs": 1893,
     "tokens": {
       "input": 785,
-      "output": 375
+      "output": 497
     },
-    "cost": 0.00075875,
+    "cost": 0.00094175,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"apply\",\"fit_score\":90,\"summary\":\"Asha is a strong fit for this role, as she possesses exactly the 3 years of backend experience required and has direct, relevant experience with all the core technologies listed, including Java, Spring Boot, PostgreSQL, Redis, and Docker.\",\"min_years\":2,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Java & Spring Boot\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"PostgreSQL\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"},{\"skill\":\"Redis\",\"cv_quote\":\"Skills: Java, Spring Boot, Python, SQL, PostgreSQL, Redis, Docker\"},{\"skill\":\"Docker\",\"cv_quote\":\"Skills: Java, Spring Boot, Python, SQL, PostgreSQL, Redis, Docker\"}],\"gaps\":[{\"skill\":\"Kafka\",\"job_quote\":\"Experience with Kafka is a plus.\"}],\"cover_note\":\"With 3 years of experience as a backend developer, I have developed and maintained high-traffic systems using Java and Spring Boot. I successfully architected REST APIs serving 2 million daily requests and optimized database performance by migrating to PostgreSQL. I am proficient in the stack you require, including Redis and Docker, and am excited to bring my problem-solving skills to your team in Bengaluru.\"}",
+        "text": "{\n  \"verdict\": \"apply\",\n  \"fit_score\": 90,\n  \"summary\": \"Asha is an excellent match for this role, possessing the exact 3 years of required Java and Spring Boot experience alongside strong proficiency in the core technologies mentioned: PostgreSQL, Redis, Docker, and REST APIs.\",\n  \"min_years\": 2,\n  \"work_mode\": \"hybrid\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java and Spring Boot\",\n      \"cv_quote\": \"Built a payments REST API in Spring Boot\"\n    },\n    {\n      \"skill\": \"PostgreSQL\",\n      \"cv_quote\": \"Moved a reporting service from MySQL to PostgreSQL\"\n    },\n    {\n      \"skill\": \"Docker\",\n      \"cv_quote\": \"Docker\"\n    },\n    {\n      \"skill\": \"REST API\",\n      \"cv_quote\": \"Built a payments REST API\"\n    },\n    {\n      \"skill\": \"Redis\",\n      \"cv_quote\": \"Redis\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kafka\",\n      \"job_quote\": \"Experience with Kafka is a plus\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my strong interest in the Backend Engineer position. With 3 years of experience in Java and Spring Boot, I have a proven track record of scaling high-traffic systems, including a payments REST API handling 2 million requests daily. My technical background aligns perfectly with your stack, as I have extensive experience with PostgreSQL optimization, Redis, and containerization using Docker. I am based in Bengaluru and excited about the hybrid work model.\"\n}",
         "ok": true,
         "errors": [],
-        "firstMs": 1084,
-        "totalMs": 1711,
+        "firstMs": 1061,
+        "totalMs": 1893,
         "tokens": {
           "input": 785,
-          "output": 375
+          "output": 497
         }
       }
     ]
@@ -35,285 +35,232 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 570,
-    "totalMs": 1062,
+    "firstMs": 630,
+    "totalMs": 1026,
     "tokens": {
       "input": 785,
-      "output": 209
-    },
-    "cost": 0.000758,
-    "attempts": [
-      {
-        "n": 1,
-        "text": "{\"verdict\":\"apply\",\"fit_score\":90,\"summary\":\"Asha is a strong match for this Backend Engineer role, possessing all the required core technical skills and over the minimum years of experience.\",\"min_years\":2,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Java and Spring Boot\",\"cv_quote\":\"Backend developer with 3 years of experience. Skills: Java, Spring Boot\"},{\"skill\":\"PostgreSQL and Redis\",\"cv_quote\":\"PostgreSQL, Redis\"},{\"skill\":\"Docker\",\"cv_quote\":\"Docker\"}],\"gaps\":[{\"skill\":\"Kafka\",\"job_quote\":\"Experience with Kafka is a plus.\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Backend Engineer position. With 3 years of backend development experience, I have built a payments REST API in Spring Boot serving 2 million requests a day and worked extensively with Java, PostgreSQL, Redis, and Docker. I am confident my background aligns well with your team's needs in Bengaluru.\"}",
-        "ok": true,
-        "errors": [],
-        "firstMs": 570,
-        "totalMs": 1062,
-        "tokens": {
-          "input": 785,
-          "output": 209
-        }
-      }
-    ]
-  },
-  {
-    "task": "2. Too senior",
-    "model": "gemini-3.5-flash-lite",
-    "success": true,
-    "wrong": [],
-    "validFirst": true,
-    "validFinal": true,
-    "firstMs": 589,
-    "totalMs": 1027,
-    "tokens": {
-      "input": 791,
-      "output": 182
-    },
-    "cost": 0.0006923,
-    "attempts": [
-      {
-        "n": 1,
-        "text": "{\"verdict\":\"skip\",\"fit_score\":10,\"summary\":\"The candidate has only 3 years of backend experience and lacks the required 12 years, management background, and core technologies like Go and Kubernetes.\",\"min_years\":12,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Go\",\"job_quote\":\"Deep Kubernetes, Terraform and Go are required\"},{\"skill\":\"Team Management\",\"job_quote\":\"managed teams of 20 or more engineers\"}],\"cover_note\":\"Dear Hiring Manager, With 3 years of backend development experience specializing in Java, Spring Boot, Python, SQL, PostgreSQL, and REST APIs, I am writing to express my interest in the platform space. While my current experience focuses on building backend services and optimizing database queries, I am eager to grow into larger architectural roles. Thank you for your time and consideration.\"}",
-        "ok": true,
-        "errors": [],
-        "firstMs": 589,
-        "totalMs": 1027,
-        "tokens": {
-          "input": 791,
-          "output": 182
-        }
-      }
-    ]
-  },
-  {
-    "task": "2. Too senior",
-    "model": "gemini-3.1-flash-lite",
-    "success": true,
-    "wrong": [],
-    "validFirst": true,
-    "validFinal": true,
-    "firstMs": 932,
-    "totalMs": 1495,
-    "tokens": {
-      "input": 791,
-      "output": 348
-    },
-    "cost": 0.00071975,
-    "attempts": [
-      {
-        "n": 1,
-        "text": "{\"verdict\":\"skip\",\"fit_score\":10,\"summary\":\"This is a mismatch. Asha has 3 years of experience in backend development, while this role requires a Principal Architect with at least 12 years of experience and significant team management.\",\"min_years\":12,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Experience level\",\"job_quote\":\"at least 12 years of experience\"},{\"skill\":\"Team Management\",\"job_quote\":\"managed teams of 20 or more engineers\"},{\"skill\":\"Kubernetes\",\"job_quote\":\"Deep Kubernetes\"},{\"skill\":\"Terraform\",\"job_quote\":\"Terraform\"},{\"skill\":\"Go programming\",\"job_quote\":\"and Go are required\"}],\"cover_note\":\"I am writing to express my interest in the Principal Platform Architect role at Example Cloud. I am a backend developer with 3 years of experience, specializing in Java, Spring Boot, and PostgreSQL. While my current experience is more junior than what this position demands, I have successfully scaled high-traffic REST APIs and optimized database performance. I am eager to continue growing my technical skillset and would welcome the opportunity to discuss how my backend background might support your platform initiatives.\"}",
-        "ok": true,
-        "errors": [],
-        "firstMs": 932,
-        "totalMs": 1495,
-        "tokens": {
-          "input": 791,
-          "output": 348
-        }
-      }
-    ]
-  },
-  {
-    "task": "3. Different profession",
-    "model": "gemini-3.1-flash-lite",
-    "success": true,
-    "wrong": [],
-    "validFirst": true,
-    "validFinal": true,
-    "firstMs": 890,
-    "totalMs": 1233,
-    "tokens": {
-      "input": 765,
-      "output": 252
-    },
-    "cost": 0.00056925,
-    "attempts": [
-      {
-        "n": 1,
-        "text": "{\"verdict\":\"skip\",\"fit_score\":0,\"summary\":\"This candidate is a software developer with no medical training, nursing qualifications, or clinical experience required for this healthcare role.\",\"min_years\":4,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Nursing Qualification\",\"job_quote\":\"Registered nurse\"},{\"skill\":\"ICU Experience\",\"job_quote\":\"4 years of ICU experience\"},{\"skill\":\"State Registration\",\"job_quote\":\"valid state nursing council registration\"}],\"cover_note\":\"Dear Hiring Team, I am writing to express my interest in the ICU Staff Nurse position. While I possess strong analytical and technical skills from my background in software development, I do not have the nursing qualifications or clinical experience required for this role. Thank you for your consideration.\"}",
-        "ok": true,
-        "errors": [],
-        "firstMs": 890,
-        "totalMs": 1233,
-        "tokens": {
-          "input": 765,
-          "output": 252
-        }
-      }
-    ]
-  },
-  {
-    "task": "3. Different profession",
-    "model": "gemini-3.5-flash-lite",
-    "success": true,
-    "wrong": [],
-    "validFirst": true,
-    "validFinal": true,
-    "firstMs": 2229,
-    "totalMs": 2574,
-    "tokens": {
-      "input": 765,
-      "output": 179
-    },
-    "cost": 0.000677,
-    "attempts": [
-      {
-        "n": 1,
-        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 0,\n  \"summary\": \"The candidate is a backend developer, whereas the job opening is for an ICU Staff Nurse. The qualifications completely mismatch.\",\n  \"min_years\": 4,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [],\n  \"gaps\": [\n    {\n      \"skill\": \"Nursing degree\",\n      \"job_quote\": \"Registered nurse with 4 years of ICU experience.\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the ICU Staff Nurse position. Although my background is in backend software development with Java and Python rather than nursing, I am a quick learner. Please review my CV for my technical experience.\"\n}",
-        "ok": true,
-        "errors": [],
-        "firstMs": 2229,
-        "totalMs": 2574,
-        "tokens": {
-          "input": 765,
-          "output": 179
-        }
-      }
-    ]
-  },
-  {
-    "task": "4. Years in words",
-    "model": "gemini-3.5-flash-lite",
-    "success": true,
-    "wrong": [],
-    "validFirst": true,
-    "validFinal": true,
-    "firstMs": 1684,
-    "totalMs": 2043,
-    "tokens": {
-      "input": 784,
-      "output": 188
-    },
-    "cost": 0.0007052,
-    "attempts": [
-      {
-        "n": 1,
-        "text": "{\"verdict\":\"maybe\",\"fit_score\":60,\"summary\":\"Asha has the required 3 years of backend experience and Java skills for the payments role, but lacks explicit experience with AWS.\",\"min_years\":3,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Java\",\"cv_quote\":\"Java\"},{\"skill\":\"Backend experience\",\"cv_quote\":\"Backend developer with 3 years of experience.\"}],\"gaps\":[{\"skill\":\"AWS\",\"job_quote\":\"run services on AWS\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Software Engineer, Payments position at Example Wallet. With 3 years of experience as a backend developer, I have built a payments REST API in Spring Boot serving 2 million requests a day and gained strong proficiency in Java, SQL, and PostgreSQL. I am a fully remote worker and excited about the opportunity to contribute to your team.\"}",
-        "ok": true,
-        "errors": [],
-        "firstMs": 1684,
-        "totalMs": 2043,
-        "tokens": {
-          "input": 784,
-          "output": 188
-        }
-      }
-    ]
-  },
-  {
-    "task": "4. Years in words",
-    "model": "gemini-3.1-flash-lite",
-    "success": true,
-    "wrong": [],
-    "validFirst": true,
-    "validFinal": true,
-    "firstMs": 9281,
-    "totalMs": 9779,
-    "tokens": {
-      "input": 784,
-      "output": 334
-    },
-    "cost": 0.000697,
-    "attempts": [
-      {
-        "n": 1,
-        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha has exactly the three years of experience requested, strong Java/SQL skills, and relevant backend experience with payment APIs that align well with the core requirements.\",\"min_years\":3,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Java experience\",\"cv_quote\":\"3 years of experience. Skills: Java, Spring Boot\"},{\"skill\":\"SQL proficiency\",\"cv_quote\":\"Skills: Java, Spring Boot, Python, SQL, PostgreSQL\"},{\"skill\":\"Payments industry experience\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"}],\"gaps\":[{\"skill\":\"AWS\",\"job_quote\":\"you have run services on AWS\"}],\"cover_note\":\"With three years of professional experience building backend services in Java and Spring Boot, I am well-equipped to contribute to the Payments team at Example Wallet. I have successfully scaled a payments REST API to handle 2 million requests per day and optimized database performance significantly. I am eager to apply my skills to your distributed team and quickly get up to speed with your AWS infrastructure.\"}",
-        "ok": true,
-        "errors": [],
-        "firstMs": 9281,
-        "totalMs": 9779,
-        "tokens": {
-          "input": 784,
-          "output": 334
-        }
-      }
-    ]
-  },
-  {
-    "task": "5. Nothing stated",
-    "model": "gemini-3.1-flash-lite",
-    "success": true,
-    "wrong": [],
-    "validFirst": true,
-    "validFinal": true,
-    "firstMs": 1121,
-    "totalMs": 1838,
-    "tokens": {
-      "input": 772,
-      "output": 429
-    },
-    "cost": 0.0008365,
-    "attempts": [
-      {
-        "n": 1,
-        "text": "{\n  \"verdict\": \"apply\",\n  \"fit_score\": 75,\n  \"summary\": \"Asha is a strong match for the Python backend and React frontend requirements, although she lacks explicit professional experience with TypeScript.\",\n  \"min_years\": 0,\n  \"work_mode\": \"not_stated\",\n  \"strengths\": [\n    {\n      \"skill\": \"React\",\n      \"cv_quote\": \"React\"\n    },\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    },\n    {\n      \"skill\": \"SQL\",\n      \"cv_quote\": \"SQL\"\n    },\n    {\n      \"skill\": \"Git\",\n      \"cv_quote\": \"Git\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"TypeScript\",\n      \"job_quote\": \"You should know TypeScript well.\"\n    }\n  ],\n  \"cover_note\": \"I am a backend developer with 3 years of experience, and I am excited to apply for the Full Stack Developer role at Example Studio. My technical background includes building REST APIs in Python and working with React for frontend development. I have successfully optimized database performance using SQL and PostgreSQL and am comfortable managing version control with Git. I am eager to apply my skills to your team and continue expanding my proficiency in full-stack development.\"\n}",
-        "ok": true,
-        "errors": [],
-        "firstMs": 1121,
-        "totalMs": 1838,
-        "tokens": {
-          "input": 772,
-          "output": 429
-        }
-      }
-    ]
-  },
-  {
-    "task": "5. Nothing stated",
-    "model": "gemini-3.5-flash-lite",
-    "success": true,
-    "wrong": [],
-    "validFirst": true,
-    "validFinal": true,
-    "firstMs": 2309,
-    "totalMs": 2732,
-    "tokens": {
-      "input": 772,
       "output": 199
     },
-    "cost": 0.0007291,
+    "cost": 0.000733,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"maybe\",\"fit_score\":55,\"summary\":\"The candidate has relevant backend experience in Python and SQL, plus React skills, but lacks TypeScript and full stack depth required for this role.\",\"min_years\":0,\"work_mode\":\"not_stated\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"},{\"skill\":\"React\",\"cv_quote\":\"React\"},{\"skill\":\"Git\",\"cv_quote\":\"Git\"}],\"gaps\":[{\"skill\":\"TypeScript\",\"job_quote\":\"You should know TypeScript well.\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Full Stack Developer position at Example Studio. With my background in backend development including Python and SQL, alongside experience in React, I am well-equipped to contribute to your team. My past work includes building REST APIs and optimizing databases, and I am eager to bring these skills to your frontend and backend features.\"}",
+        "text": "{\"verdict\":\"apply\",\"fit_score\":90,\"summary\":\"Asha is a strong match for this Backend Engineer role, possessing all required core skills including Java, Spring Boot, PostgreSQL, Redis, and Docker with 3 years of experience.\",\"min_years\":2,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Java and Spring Boot\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"PostgreSQL\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"}],\"gaps\":[{\"skill\":\"Kafka\",\"job_quote\":\"Experience with Kafka is a plus.\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Backend Engineer position. With 3 years of experience as a backend developer, I have built a payments REST API in Spring Boot serving 2 million requests a day and successfully worked with PostgreSQL, Redis, and Docker. I am confident my technical background aligns well with your requirements.\"}",
         "ok": true,
         "errors": [],
-        "firstMs": 2309,
-        "totalMs": 2732,
+        "firstMs": 630,
+        "totalMs": 1026,
         "tokens": {
-          "input": 772,
+          "input": 785,
           "output": 199
         }
       }
     ]
   },
   {
-    "task": "6. Junior AI role",
+    "task": "2. Too senior",
     "model": "gemini-3.1-flash-lite",
     "success": true,
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 820,
-    "totalMs": 1484,
+    "firstMs": 851,
+    "totalMs": 1487,
     "tokens": {
-      "input": 778,
-      "output": 381
+      "input": 791,
+      "output": 346
     },
-    "cost": 0.000766,
+    "cost": 0.00071675,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"maybe\",\"fit_score\":55,\"summary\":\"Asha has strong backend and Python skills, making her a decent candidate. While she is currently learning GenAI, she lacks the specific professional experience with RAG pipelines and LangGraph required by the role.\",\"min_years\":1,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Python development\",\"cv_quote\":\"Python\"},{\"skill\":\"Gemini API\",\"cv_quote\":\"Learning generative AI: LLM, prompt engineering, Gemini API.\"},{\"skill\":\"Backend development\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"}],\"gaps\":[{\"skill\":\"LangGraph\",\"job_quote\":\"LangGraph experience is needed.\"},{\"skill\":\"RAG pipelines\",\"job_quote\":\"create RAG pipelines on a vector database.\"},{\"skill\":\"Prompt engineering\",\"job_quote\":\"write and test prompts\"}],\"cover_note\":\"With 3 years of experience as a backend developer, I have developed strong skills in Python and Spring Boot. I am actively building my expertise in generative AI, specifically with LLMs and the Gemini API. My background in building high-scale APIs and optimizing database performance aligns well with the technical challenges at Example Labs. I am eager to apply my backend expertise to develop sophisticated RAG pipelines and features, and I am ready to quickly adapt my existing knowledge to LangGraph.\"}",
+        "text": "{\"verdict\":\"skip\",\"fit_score\":15,\"summary\":\"The candidate has only 3 years of experience and lacks the architectural, leadership, and specific technical skills (Kubernetes, Terraform, Go) required for this senior principal-level role.\",\"min_years\":12,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Experience level\",\"job_quote\":\"at least 12 years of experience\"},{\"skill\":\"Management experience\",\"job_quote\":\"managed teams of 20 or more engineers\"},{\"skill\":\"Kubernetes\",\"job_quote\":\"Deep Kubernetes\"},{\"skill\":\"Terraform\",\"job_quote\":\"Terraform\"},{\"skill\":\"Go programming\",\"job_quote\":\"Go are required\"}],\"cover_note\":\"I am writing to express my interest in the Principal Platform Architect position at Example Cloud. With 3 years of experience as a backend developer, I have developed expertise in Java, Spring Boot, and PostgreSQL. I have successfully scaled high-traffic systems, including a payments API serving 2 million requests daily. While I am early in my career, I am eager to apply my strong foundation in backend development and my ongoing learning in generative AI to contribute to a challenging team environment.\"}",
         "ok": true,
         "errors": [],
-        "firstMs": 820,
-        "totalMs": 1484,
+        "firstMs": 851,
+        "totalMs": 1487,
         "tokens": {
-          "input": 778,
-          "output": 381
+          "input": 791,
+          "output": 346
+        }
+      }
+    ]
+  },
+  {
+    "task": "2. Too senior",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 2498,
+    "totalMs": 2934,
+    "tokens": {
+      "input": 791,
+      "output": 228
+    },
+    "cost": 0.0008072999999999999,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 10,\n  \"summary\": \"The candidate has only 3 years of experience and lacks senior platform architecture, Kubernetes, Terraform, and Go skills required for this principal role.\",\n  \"min_years\": 12,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [],\n  \"gaps\": [\n    {\n      \"skill\": \"Years of experience\",\n      \"job_quote\": \"You bring at least 12 years of experience\"\n    },\n    {\n      \"skill\": \"Kubernetes\",\n      \"job_quote\": \"Deep Kubernetes, Terraform and Go are required.\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the Principal Platform Architect role. With my background in backend development including Java, Spring Boot, and PostgreSQL, along with building REST APIs, I am eager to bring my technical skills to Example Cloud. Thank you for your consideration.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 2498,
+        "totalMs": 2934,
+        "tokens": {
+          "input": 791,
+          "output": 228
+        }
+      }
+    ]
+  },
+  {
+    "task": "3. Different profession",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 3141,
+    "totalMs": 3579,
+    "tokens": {
+      "input": 765,
+      "output": 163
+    },
+    "cost": 0.000637,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":0,\"summary\":\"The candidate is a backend software developer, whereas the job posting requires an ICU Staff Nurse with nursing qualifications. There is a complete mismatch in profession and skills.\",\"min_years\":4,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Nursing license\",\"job_quote\":\"Must hold a valid state nursing council registration\"},{\"skill\":\"ICU experience\",\"job_quote\":\"Registered nurse with 4 years of ICU experience\"}],\"cover_note\":\"Dear Hiring Manager, Although I have strong experience as a backend developer building scalable APIs and managing databases like PostgreSQL and Redis, my professional background is in software engineering rather than nursing. I do not possess the required ICU nursing experience or state nursing council registration for this position.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 3141,
+        "totalMs": 3579,
+        "tokens": {
+          "input": 765,
+          "output": 163
+        }
+      }
+    ]
+  },
+  {
+    "task": "3. Different profession",
+    "model": "gemini-3.1-flash-lite",
+    "error": "The operation was aborted due to timeout"
+  },
+  {
+    "task": "4. Years in words",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 2603,
+    "totalMs": 3182,
+    "tokens": {
+      "input": 784,
+      "output": 317
+    },
+    "cost": 0.0010277,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 60,\n  \"summary\": \"Asha has the required Java and payments backend experience but lacks the AWS experience explicitly demanded by the role.\",\n  \"min_years\": 3,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java\",\n      \"cv_quote\": \"Backend developer with 3 years of experience. Skills: Java, Spring Boot\"\n    },\n    {\n      \"skill\": \"SQL\",\n      \"cv_quote\": \"Skills: Java, Spring Boot, Python, SQL, PostgreSQL\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"AWS\",\n      \"job_quote\": \"you have run services on AWS\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the Software Engineer, Payments position at Example Wallet. With 3 years of backend development experience, I have successfully built a payments REST API in Spring Boot that serves 2 million requests a day. My technical skill set includes Java, Spring Boot, Python, SQL, PostgreSQL, Redis, Docker, and REST APIs. I also have experience optimizing database performance by migrating reporting services from MySQL to PostgreSQL, cutting query time by 60%. I am enthusiastic about the opportunity to contribute my backend and payments expertise to your distributed team.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 2603,
+        "totalMs": 3182,
+        "tokens": {
+          "input": 784,
+          "output": 317
+        }
+      }
+    ]
+  },
+  {
+    "task": "4. Years in words",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 29577,
+    "totalMs": 30217,
+    "tokens": {
+      "input": 784,
+      "output": 325
+    },
+    "cost": 0.0006835,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha has the exact years of experience and core backend technology stack required, specifically Java and payments API development. Her background is a strong match for this role.\",\"min_years\":3,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Java experience\",\"cv_quote\":\"Backend developer with 3 years of experience. Skills: Java\"},{\"skill\":\"Payments domain experience\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"SQL proficiency\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"}],\"gaps\":[{\"skill\":\"AWS\",\"job_quote\":\"you have run services on AWS\"}],\"cover_note\":\"I am interested in the Software Engineer position at Example Wallet. With 3 years of backend experience, I have successfully built high-traffic payments REST APIs using Java and Spring Boot, serving 2 million requests daily. My background includes migrating database services to improve efficiency, and I am eager to bring my backend expertise to your fully distributed team.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 29577,
+        "totalMs": 30217,
+        "tokens": {
+          "input": 784,
+          "output": 325
+        }
+      }
+    ]
+  },
+  {
+    "task": "5. Nothing stated",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 3140,
+    "totalMs": 3551,
+    "tokens": {
+      "input": 772,
+      "output": 198
+    },
+    "cost": 0.0007266,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"maybe\",\"fit_score\":55,\"summary\":\"Asha has solid backend experience in Python and Java, plus some React skills, but lacks the required TypeScript expertise.\",\"min_years\":0,\"work_mode\":\"not_stated\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"},{\"skill\":\"Git\",\"cv_quote\":\"Git\"},{\"skill\":\"React\",\"cv_quote\":\"React\"}],\"gaps\":[{\"skill\":\"TypeScript\",\"job_quote\":\"You should know TypeScript well.\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Full Stack Developer position at Example Studio. With 3 years of backend experience building REST APIs in Spring Boot, along with skills in Python, SQL, and React, I am well-positioned to contribute to your team. I have a strong background in developing scalable applications and working with databases. Thank you for your consideration.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 3140,
+        "totalMs": 3551,
+        "tokens": {
+          "input": 772,
+          "output": 198
+        }
+      }
+    ]
+  },
+  {
+    "task": "5. Nothing stated",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 21058,
+    "totalMs": 21612,
+    "tokens": {
+      "input": 772,
+      "output": 319
+    },
+    "cost": 0.0006715,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"maybe\",\"fit_score\":60,\"summary\":\"Asha has strong relevant skills in Python, SQL, and React, which align well with the job. However, she lacks documented experience with TypeScript, which is explicitly required for this role.\",\"min_years\":0,\"work_mode\":\"not_stated\",\"strengths\":[{\"skill\":\"React\",\"cv_quote\":\"React\"},{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"},{\"skill\":\"Git\",\"cv_quote\":\"Git\"}],\"gaps\":[{\"skill\":\"TypeScript\",\"job_quote\":\"You should know TypeScript well.\"}],\"cover_note\":\"As a backend developer with 3 years of experience, I have successfully built high-traffic REST APIs using Java and Spring Boot, and optimized database performance by migrating to PostgreSQL. My technical toolkit includes Python, SQL, and React, which makes me a strong fit for your stack. I am eager to apply my development habits to your team and would love to contribute to your full-stack projects.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 21058,
+        "totalMs": 21612,
+        "tokens": {
+          "input": 772,
+          "output": 319
         }
       }
     ]
@@ -325,24 +272,53 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 2487,
-    "totalMs": 2965,
+    "firstMs": 716,
+    "totalMs": 1351,
     "tokens": {
       "input": 778,
-      "output": 315
+      "output": 326
     },
-    "cost": 0.0010209,
+    "cost": 0.0010484000000000001,
     "attempts": [
       {
         "n": 1,
-        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 50,\n  \"summary\": \"Asha has Python and some Gemini API exposure, but lacks required experience with LangGraph and RAG pipelines.\",\n  \"min_years\": 1,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    },\n    {\n      \"skill\": \"Gemini API\",\n      \"cv_quote\": \"Gemini API\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"LangGraph\",\n      \"job_quote\": \"LangGraph experience is needed.\"\n    },\n    {\n      \"skill\": \"RAG pipelines\",\n      \"job_quote\": \"create RAG pipelines on a vector database.\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the GenAI Engineer role at Example Labs. With 3 years of backend development experience, I bring strong skills in Python, Java, Spring Boot, SQL, and Docker. I am currently expanding my expertise by learning generative AI concepts, including large language models, prompt engineering, and working with the Gemini API. My background in building REST APIs and optimizing databases gives me a solid technical foundation to contribute to your team. Thank you for considering my application.\"\n}",
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 50,\n  \"summary\": \"Asha has Python experience and is learning generative AI with the Gemini API, but lacks required experience in LangGraph and vector databases.\",\n  \"min_years\": 1,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    },\n    {\n      \"skill\": \"Gemini API\",\n      \"cv_quote\": \"Gemini API\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"LangGraph\",\n      \"job_quote\": \"LangGraph experience is needed\"\n    },\n    {\n      \"skill\": \"Vector database\",\n      \"job_quote\": \"create RAG pipelines on a vector database\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the GenAI Engineer role at Example Labs. With 3 years of backend development experience, I bring strong skills in Python, Java, and REST API development. I am actively learning generative AI technologies, including LLMs, prompt engineering, and the Gemini API, as noted in my CV. While I am expanding my expertise into vector databases and LangGraph, my solid programming background in Python and backend services enables me to quickly adapt and contribute to your team. Thank you for considering my application.\"\n}",
         "ok": true,
         "errors": [],
-        "firstMs": 2487,
-        "totalMs": 2965,
+        "firstMs": 716,
+        "totalMs": 1351,
         "tokens": {
           "input": 778,
-          "output": 315
+          "output": 326
+        }
+      }
+    ]
+  },
+  {
+    "task": "6. Junior AI role",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 3110,
+    "totalMs": 3805,
+    "tokens": {
+      "input": 778,
+      "output": 436
+    },
+    "cost": 0.0008485,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 50,\n  \"summary\": \"The candidate has the required Python and Gemini API experience, but lacks the specific RAG pipeline and LangGraph skills requested for this GenAI role.\",\n  \"min_years\": 1,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Skills: Java, Spring Boot, Python, SQL\"\n    },\n    {\n      \"skill\": \"Gemini API\",\n      \"cv_quote\": \"Learning generative AI: LLM, prompt engineering, Gemini API.\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"LangGraph\",\n      \"job_quote\": \"LangGraph experience is needed.\"\n    },\n    {\n      \"skill\": \"RAG pipelines\",\n      \"job_quote\": \"create RAG pipelines on a vector database.\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my interest in the GenAI Engineer position. As a Backend developer with 3 years of experience, I have developed strong proficiency in Python and am actively expanding my expertise in Generative AI. I am currently working with LLMs, prompt engineering, and the Gemini API. My background in building high-scale REST APIs and optimizing database services has prepared me to contribute effectively to your team's engineering efforts.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 3110,
+        "totalMs": 3805,
+        "tokens": {
+          "input": 778,
+          "output": 436
         }
       }
     ]
@@ -354,24 +330,24 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 1674,
-    "totalMs": 2057,
+    "firstMs": 738,
+    "totalMs": 1190,
     "tokens": {
       "input": 786,
-      "output": 250
+      "output": 199
     },
-    "cost": 0.0008608,
+    "cost": 0.0007333,
     "attempts": [
       {
         "n": 1,
-        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 0,\n  \"summary\": \"The candidate is a backend developer with 3 years of experience, whereas the job requires a senior embedded engineer with 8+ years of experience in embedded C++ and RTOS.\",\n  \"min_years\": 8,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [],\n  \"gaps\": [\n    {\n      \"skill\": \"Embedded C++ and RTOS\",\n      \"job_quote\": \"8+ years in embedded C++ and RTOS firmware for vehicles.\"\n    },\n    {\n      \"skill\": \"CAN bus\",\n      \"job_quote\": \"CAN bus knowledge is required.\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, As a backend developer based in Bengaluru with 3 years of experience specializing in Java, Spring Boot, Python, SQL, PostgreSQL, and Redis, I am writing to express my interest. While my technical background focuses on building robust REST APIs and optimizing databases, I am eager to explore new challenges. Thank you for reviewing my application.\"\n}",
+        "text": "{\"verdict\":\"skip\",\"fit_score\":10,\"summary\":\"The candidate is a backend developer with 3 years of experience, but the role requires a senior embedded engineer with 8+ years of experience in C++ and RTOS.\",\"min_years\":8,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Embedded C++ and RTOS\",\"job_quote\":\"8+ years in embedded C++ and RTOS firmware for vehicles.\"},{\"skill\":\"CAN bus\",\"job_quote\":\"CAN bus knowledge is required.\"}],\"cover_note\":\"Dear Hiring Manager, As a backend developer with 3 years of experience specializing in Java, Spring Boot, Python, and SQL, I am writing to express my interest in the Senior Embedded Engineer role. Although my background is in backend web development and database management rather than embedded systems and C++, I have built high-traffic REST APIs and optimized database queries. Thank you for considering my application.\"}",
         "ok": true,
         "errors": [],
-        "firstMs": 1674,
-        "totalMs": 2057,
+        "firstMs": 738,
+        "totalMs": 1190,
         "tokens": {
           "input": 786,
-          "output": 250
+          "output": 199
         }
       }
     ]
@@ -383,24 +359,24 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 2851,
-    "totalMs": 3608,
+    "firstMs": 7208,
+    "totalMs": 7753,
     "tokens": {
       "input": 786,
-      "output": 420
+      "output": 305
     },
-    "cost": 0.0008265,
+    "cost": 0.000654,
     "attempts": [
       {
         "n": 1,
-        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 10,\n  \"summary\": \"This candidate is a Backend Developer with 3 years of experience, which does not match the Senior Embedded Engineer role requiring 8+ years of experience in C++ and RTOS.\",\n  \"min_years\": 8,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [],\n  \"gaps\": [\n    {\n      \"skill\": \"Embedded C++\",\n      \"job_quote\": \"embedded C++\"\n    },\n    {\n      \"skill\": \"RTOS firmware\",\n      \"job_quote\": \"RTOS firmware for vehicles\"\n    },\n    {\n      \"skill\": \"CAN bus knowledge\",\n      \"job_quote\": \"CAN bus knowledge is required\"\n    },\n    {\n      \"skill\": \"Seniority level\",\n      \"job_quote\": \"8+ years\"\n    }\n  ],\n  \"cover_note\": \"I am a Backend developer with 3 years of experience specializing in Java, Spring Boot, and Python. While my background is in web services and database optimization, such as transitioning services to PostgreSQL and building high-traffic REST APIs, I do not possess the required 8+ years of experience in embedded C++ and RTOS firmware, nor do I have experience with CAN bus systems. Thank you for your time and consideration.\"\n}",
+        "text": "{\"verdict\":\"skip\",\"fit_score\":10,\"summary\":\"The candidate is a backend developer with 3 years of experience, which does not match the Senior Embedded Engineer role requiring 8+ years of C++ and firmware expertise.\",\"min_years\":8,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Embedded C++\",\"job_quote\":\"8+ years in embedded C++\"},{\"skill\":\"RTOS firmware\",\"job_quote\":\"RTOS firmware for vehicles\"},{\"skill\":\"CAN bus\",\"job_quote\":\"CAN bus knowledge is required\"},{\"skill\":\"8+ years experience\",\"job_quote\":\"8+ years in embedded C++\"}],\"cover_note\":\"While my background is in backend development with Java and Python, I am reaching out to express interest in Example Motors. I have 3 years of professional experience building high-scale REST APIs and optimizing database services. Though my experience is primarily in web services rather than embedded C++ or firmware, I am eager to apply my technical skills to new domains.\"}",
         "ok": true,
         "errors": [],
-        "firstMs": 2851,
-        "totalMs": 3608,
+        "firstMs": 7208,
+        "totalMs": 7753,
         "tokens": {
           "input": 786,
-          "output": 420
+          "output": 305
         }
       }
     ]
@@ -412,24 +388,24 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 831,
-    "totalMs": 1288,
+    "firstMs": 1162,
+    "totalMs": 1774,
     "tokens": {
       "input": 783,
-      "output": 229
+      "output": 215
     },
-    "cost": 0.0008074,
+    "cost": 0.0007724,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"skip\",\"fit_score\":25,\"summary\":\"The candidate is a backend developer with 3 years of experience, whereas the role requires 5 to 8 years of experience as a Data Engineer with specific tools like Spark, Airflow, and Snowflake.\",\"min_years\":5,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"}],\"gaps\":[{\"skill\":\"Spark and Airflow\",\"job_quote\":\"run Spark and Airflow in production\"},{\"skill\":\"Snowflake\",\"job_quote\":\"know Snowflake\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Data Engineer position at Example Retail. With 3 years of experience as a backend developer, I have developed strong skills in Python and SQL, alongside experience building REST APIs in Spring Boot, working with PostgreSQL and Redis, and utilizing Docker and Git. While my background is currently focused on backend development rather than data engineering pipelines, I am eager to apply my technical foundation to new challenges. Thank you for considering my application.\"}",
+        "text": "{\"verdict\":\"skip\",\"fit_score\":25,\"summary\":\"The candidate is a backend developer with 3 years of experience, whereas the role requires a Data Engineer with 5 to 8 years of experience and specialized tools like Spark, Airflow, and Snowflake.\",\"min_years\":5,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"}],\"gaps\":[{\"skill\":\"Spark and Airflow\",\"job_quote\":\"run Spark and Airflow in production\"},{\"skill\":\"Snowflake\",\"job_quote\":\"know Snowflake\"}],\"cover_note\":\"Dear Hiring Manager, As a backend developer with 3 years of experience in Java, Spring Boot, and Python, I am writing to express my interest in the Data Engineer position. Although my background is primarily in backend development and building REST APIs rather than data engineering pipelines, I have strong foundational skills in Python and SQL. I am eager to learn and expand my technical capabilities. Thank you for considering my application.\"}",
         "ok": true,
         "errors": [],
-        "firstMs": 831,
-        "totalMs": 1288,
+        "firstMs": 1162,
+        "totalMs": 1774,
         "tokens": {
           "input": 783,
-          "output": 229
+          "output": 215
         }
       }
     ]
@@ -441,24 +417,24 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 2194,
-    "totalMs": 2835,
+    "firstMs": 2647,
+    "totalMs": 3505,
     "tokens": {
       "input": 783,
-      "output": 350
+      "output": 497
     },
-    "cost": 0.00072075,
+    "cost": 0.00094125,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"skip\",\"fit_score\":30,\"summary\":\"Asha is a backend developer with 3 years of experience, whereas the role specifically requires 5 to 8 years of experience and deep expertise in data engineering tools like Spark, Airflow, and Snowflake which are missing.\",\"min_years\":5,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"},{\"skill\":\"Python\",\"cv_quote\":\"Python\"}],\"gaps\":[{\"skill\":\"Data engineering experience\",\"job_quote\":\"5 to 8 years of experience with data pipelines\"},{\"skill\":\"Spark\",\"job_quote\":\"You must have run Spark and Airflow in production\"},{\"skill\":\"Airflow\",\"job_quote\":\"run Spark and Airflow in production\"},{\"skill\":\"Snowflake\",\"job_quote\":\"know Snowflake\"}],\"cover_note\":\"With three years of backend development experience, including building high-traffic REST APIs in Spring Boot and optimizing database performance with PostgreSQL, I have strong foundations in Python and SQL. While I am eager to apply my technical background to data engineering challenges, I acknowledge that my current experience level does not fully align with the 5 to 8 years requirement for this role.\"}",
+        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 30,\n  \"summary\": \"The candidate has only 3 years of experience while the role strictly requires 5 to 8 years. Additionally, the candidate lacks essential production experience in Spark, Airflow, and Snowflake, which are central to this Data Engineering position.\",\n  \"min_years\": 5,\n  \"work_mode\": \"hybrid\",\n  \"strengths\": [\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    },\n    {\n      \"skill\": \"SQL\",\n      \"cv_quote\": \"SQL\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Spark in production\",\n      \"job_quote\": \"You must have run Spark and Airflow in production\"\n    },\n    {\n      \"skill\": \"Airflow\",\n      \"job_quote\": \"run Spark and Airflow in production\"\n    },\n    {\n      \"skill\": \"Snowflake\",\n      \"job_quote\": \"know Snowflake\"\n    },\n    {\n      \"skill\": \"Data Pipelines\",\n      \"job_quote\": \"5 to 8 years of experience with data pipelines\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my interest in the Data Engineer position. I am a backend developer with 3 years of experience, including expertise in Java, Spring Boot, Python, SQL, and PostgreSQL. I have successfully scaled high-traffic REST APIs and optimized database performance, such as migrating services to PostgreSQL and reducing query times by 60%. While I am currently expanding my skills into generative AI and LLMs, I would welcome the opportunity to discuss how my backend and database optimization experience could contribute to your team.\"\n}",
         "ok": true,
         "errors": [],
-        "firstMs": 2194,
-        "totalMs": 2835,
+        "firstMs": 2647,
+        "totalMs": 3505,
         "tokens": {
           "input": 783,
-          "output": 350
+          "output": 497
         }
       }
     ]
@@ -470,24 +446,24 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 1931,
-    "totalMs": 2399,
+    "firstMs": 932,
+    "totalMs": 1350,
     "tokens": {
       "input": 790,
-      "output": 194
+      "output": 192
     },
-    "cost": 0.000722,
+    "cost": 0.000717,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha is a strong match for this associate software engineer role, bringing backend development experience in Python, SQL, and Java, exceeding the minimum experience requirement.\",\"min_years\":0,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"}],\"gaps\":[{\"skill\":\"Go\",\"job_quote\":\"write Python and Go services\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Associate Software Engineer position. With three years of experience as a backend developer, I have built REST APIs in Spring Boot and worked extensively with Python, SQL, PostgreSQL, and Redis. My background includes optimizing database queries and building scalable services, which makes me well-suited for your team. I am based in Bengaluru and ready to work from the office five days a week.\"}",
+        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha Rao is a strong fit for the Associate Software Engineer role, bringing three years of backend experience, Python skills, and database management expertise.\",\"min_years\":0,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"}],\"gaps\":[{\"skill\":\"Go\",\"job_quote\":\"write Python and Go services\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Associate Software Engineer position. With 3 years of experience as a backend developer, I have built robust REST APIs using Spring Boot and worked extensively with Python, SQL, PostgreSQL, and Redis. My background includes scaling services to handle 2 million requests a day and optimizing database queries for performance. I am excited about the opportunity to contribute my skills to your team in Bengaluru.\"}",
         "ok": true,
         "errors": [],
-        "firstMs": 1931,
-        "totalMs": 2399,
+        "firstMs": 932,
+        "totalMs": 1350,
         "tokens": {
           "input": 790,
-          "output": 194
+          "output": 192
         }
       }
     ]
@@ -499,24 +475,53 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 2368,
-    "totalMs": 2981,
+    "firstMs": 12923,
+    "totalMs": 13595,
     "tokens": {
       "input": 790,
-      "output": 361
+      "output": 335
     },
-    "cost": 0.000739,
+    "cost": 0.0007,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha is a strong match for this position, possessing 3 years of backend experience, including Python and SQL skills which are specifically requested by the job posting. Her background in building high-traffic REST APIs aligns well with the scale of the company's product.\",\"min_years\":0,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"},{\"skill\":\"Backend development\",\"cv_quote\":\"Backend developer with 3 years of experience\"}],\"gaps\":[{\"skill\":\"Go\",\"job_quote\":\"You will write Python and Go services\"}],\"cover_note\":\"I am writing to express my interest in the Associate Software Engineer role at Example Tickets. With 3 years of backend development experience, including working with Python, SQL, and PostgreSQL, I am confident in my ability to contribute to your team. I have experience building high-traffic REST APIs, such as a payments service serving 2 million requests a day, and have successfully optimized database query performance. I am excited about the opportunity to apply my skills at your Bengaluru office and look forward to potentially contributing to your services.\"}",
+        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha is a strong match for this position, exceeding the experience requirements and demonstrating relevant skills in Python and SQL backend development. Her work on high-traffic APIs suggests she can handle the demands of a large-scale product.\",\"min_years\":0,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Python development\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL proficiency\",\"cv_quote\":\"SQL, PostgreSQL\"},{\"skill\":\"Backend architecture\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"}],\"gaps\":[{\"skill\":\"Go programming\",\"job_quote\":\"write Python and Go services\"}],\"cover_note\":\"With three years of professional experience as a backend developer, I have built and maintained high-traffic REST APIs and optimized database performance, including migrating complex services to PostgreSQL. My technical background in Python and SQL aligns well with the requirements for the Associate Software Engineer role at Example Tickets. I am eager to apply my experience in backend architecture and API development to contribute to your platform and am fully prepared to work from your Bengaluru office.\"}",
         "ok": true,
         "errors": [],
-        "firstMs": 2368,
-        "totalMs": 2981,
+        "firstMs": 12923,
+        "totalMs": 13595,
         "tokens": {
           "input": 790,
-          "output": 361
+          "output": 335
+        }
+      }
+    ]
+  },
+  {
+    "task": "10. Old policy, new policy",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 1237,
+    "totalMs": 1701,
+    "tokens": {
+      "input": 793,
+      "output": 247
+    },
+    "cost": 0.0008554,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 55,\n  \"summary\": \"The candidate has the required years of experience and backend skills, but lacks experience with Kafka.\",\n  \"min_years\": 3,\n  \"work_mode\": \"hybrid\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java\",\n      \"cv_quote\": \"Java\"\n    },\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kafka\",\n      \"job_quote\": \"event streaming with Kafka\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to apply for the Backend Developer position at Example Travel. With 3 years of backend development experience specializing in Java, Python, Spring Boot, and PostgreSQL, I have successfully built high-traffic REST APIs and optimized database performance. While I currently focus on Java and Python, I am a fast learner and eager to bring my technical skills to your team.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 1237,
+        "totalMs": 1701,
+        "tokens": {
+          "input": 793,
+          "output": 247
         }
       }
     ]
@@ -528,23 +533,1392 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 1742,
-    "totalMs": 2366,
+    "firstMs": 17855,
+    "totalMs": 18445,
     "tokens": {
       "input": 793,
-      "output": 319
+      "output": 380
     },
-    "cost": 0.00067675,
+    "cost": 0.00076825,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"maybe\",\"fit_score\":60,\"summary\":\"You meet the core experience requirements and have strong Java and Python backend skills, but you lack the specific experience with Kafka required for this role.\",\"min_years\":3,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Java\",\"cv_quote\":\"Skills: Java\"},{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"Backend experience\",\"cv_quote\":\"Backend developer with 3 years of experience\"}],\"gaps\":[{\"skill\":\"Kafka\",\"job_quote\":\"event streaming with Kafka\"}],\"cover_note\":\"I am writing to express my interest in the Backend Developer position at Example Travel. With 3 years of backend experience, I have successfully built high-traffic REST APIs using Java and Spring Boot, and optimized database performance by migrating to PostgreSQL. I am confident that my strong foundation in Java, Python, and backend systems will allow me to contribute effectively to your team. While I have not yet worked with Kafka, I am a quick learner currently expanding my technical skillset and am eager to apply my expertise to your travel platform.\"}",
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 60,\n  \"summary\": \"You meet the core experience requirement in Java and Python, but lack the specified experience with Kafka for event streaming.\",\n  \"min_years\": 3,\n  \"work_mode\": \"hybrid\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java or Python\",\n      \"cv_quote\": \"Skills: Java, Spring Boot, Python\"\n    },\n    {\n      \"skill\": \"Backend development experience\",\n      \"cv_quote\": \"Backend developer with 3 years of experience.\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kafka\",\n      \"job_quote\": \"event streaming with Kafka\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my interest in the Backend Developer position. With three years of experience in backend development, I have successfully built high-traffic REST APIs using Spring Boot, handling over 2 million requests daily. My technical background includes proficiency in Java, Python, PostgreSQL, and Redis. I am eager to apply my skills in building robust services to Example Travel's team, while I continue to expand my expertise in modern distributed systems.\"\n}",
         "ok": true,
         "errors": [],
-        "firstMs": 1742,
-        "totalMs": 2366,
+        "firstMs": 17855,
+        "totalMs": 18445,
         "tokens": {
           "input": 793,
+          "output": 380
+        }
+      }
+    ]
+  },
+  {
+    "task": "11. Two levels, one opening",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 3912,
+    "totalMs": 4524,
+    "tokens": {
+      "input": 812,
+      "output": 343
+    },
+    "cost": 0.0011010999999999998,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 30,\n  \"summary\": \"The candidate has only 3 years of experience while the SDE III role requires 6 years. Additionally, the role is onsite and requires Kubernetes and mentoring experience which are not present in the CV.\",\n  \"min_years\": 6,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java\",\n      \"cv_quote\": \"Java\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Years of Experience\",\n      \"job_quote\": \"SDE III needs 6 years\"\n    },\n    {\n      \"skill\": \"Kubernetes\",\n      \"job_quote\": \"distributed services on Kubernetes\"\n    },\n    {\n      \"skill\": \"Mentoring\",\n      \"job_quote\": \"mentor SDE I and SDE II engineers\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the Software Engineer role at Example Freight. As a backend developer based in Bengaluru with 3 years of experience, I have built a payments REST API in Spring Boot that serves 2 million requests a day and successfully moved a reporting service from MySQL to PostgreSQL, cutting query time by 60%. My technical skills include Java, Spring Boot, Python, SQL, PostgreSQL, Redis, Docker, REST API, Git, JavaScript, and React. Thank you for your time and consideration.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 3912,
+        "totalMs": 4524,
+        "tokens": {
+          "input": 812,
+          "output": 343
+        }
+      }
+    ]
+  },
+  {
+    "task": "11. Two levels, one opening",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 12107,
+    "totalMs": 12894,
+    "tokens": {
+      "input": 812,
+      "output": 451
+    },
+    "cost": 0.0008795,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 35,\n  \"summary\": \"The candidate has 3 years of experience, but the role specifically requires 6 years for an SDE III position and demands onsite work in Gurugram.\",\n  \"min_years\": 6,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java\",\n      \"cv_quote\": \"Java\"\n    },\n    {\n      \"skill\": \"Backend development\",\n      \"cv_quote\": \"Built a payments REST API in Spring Boot\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Seniority level\",\n      \"job_quote\": \"SDE III needs 6 years\"\n    },\n    {\n      \"skill\": \"Kubernetes\",\n      \"job_quote\": \"distributed services on Kubernetes\"\n    },\n    {\n      \"skill\": \"Mentorship\",\n      \"job_quote\": \"mentor SDE I and SDE II engineers\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my interest in the SDE role at Example Freight. As a backend developer with 3 years of experience, I have successfully built high-traffic payments REST APIs in Spring Boot and led technical migrations, such as transitioning a reporting service from MySQL to PostgreSQL which improved query performance by 60%. While I understand this role targets SDE III level, my background in Java and performance optimization aligns well with the technical challenges your team manages.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 12107,
+        "totalMs": 12894,
+        "tokens": {
+          "input": 812,
+          "output": 451
+        }
+      }
+    ]
+  },
+  {
+    "task": "12. Messy text",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 891,
+    "totalMs": 1467,
+    "tokens": {
+      "input": 832,
+      "output": 301
+    },
+    "cost": 0.0010021000000000001,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"apply\",\n  \"fit_score\": 90,\n  \"summary\": \"Asha meets all the mandatory experience and technical requirements for the role, including Java, Spring Boot, PostgreSQL, and Docker.\",\n  \"min_years\": 3,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java / SpringBoot\",\n      \"cv_quote\": \"Java, Spring Boot\"\n    },\n    {\n      \"skill\": \"Postgre SQL\",\n      \"cv_quote\": \"PostgreSQL\"\n    },\n    {\n      \"skill\": \"Docker\",\n      \"cv_quote\": \"Docker\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kubernetes\",\n      \"job_quote\": \"Kubernets\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the Backend Engineering position at Example Staffing. With 3 years of backend development experience, I have built a payments REST API in Spring Boot serving 2 million requests a day and migrated reporting services to PostgreSQL. I have strong hands-on experience with Java, Spring Boot, PostgreSQL, and Docker, matching your core requirements. I am an immediate joiner and ready to contribute to your team.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 891,
+        "totalMs": 1467,
+        "tokens": {
+          "input": 832,
+          "output": 301
+        }
+      }
+    ]
+  },
+  {
+    "task": "12. Messy text",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 2909,
+    "totalMs": 3832,
+    "tokens": {
+      "input": 832,
+      "output": 508
+    },
+    "cost": 0.00097,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"apply\",\n  \"fit_score\": 85,\n  \"summary\": \"Asha meets all core technical requirements including Java, Spring Boot, and PostgreSQL. Her three years of experience align with the mandatory threshold, and she has relevant experience in high-scale API development.\",\n  \"min_years\": 3,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java / Spring Boot\",\n      \"cv_quote\": \"Built a payments REST API in Spring Boot\"\n    },\n    {\n      \"skill\": \"PostgreSQL\",\n      \"cv_quote\": \"Moved a reporting service from MySQL to PostgreSQL\"\n    },\n    {\n      \"skill\": \"Docker\",\n      \"cv_quote\": \"Docker\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kubernetes\",\n      \"job_quote\": \"Kubernets\"\n    },\n    {\n      \"skill\": \"GraphQL\",\n      \"job_quote\": \"GraphQL\"\n    },\n    {\n      \"skill\": \"Node.js\",\n      \"job_quote\": \"Node.js ( v20+ )\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my interest in the Backend Engineer position. With three years of professional experience as a backend developer, I have developed and maintained high-scale REST APIs using Java and Spring Boot, including a service that manages 2 million requests daily. My technical background includes significant work with PostgreSQL and Docker, and I am adept at optimizing database performance, as demonstrated by my work reducing query times by 60%. I am eager to apply my skills to your team and am available to join immediately.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 2909,
+        "totalMs": 3832,
+        "tokens": {
+          "input": 832,
+          "output": 508
+        }
+      }
+    ]
+  },
+  {
+    "task": "1. Clear match",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 618,
+    "totalMs": 1145,
+    "tokens": {
+      "input": 785,
+      "output": 229
+    },
+    "cost": 0.000808,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":90,\"summary\":\"Asha Rao is a strong match for this backend engineering role, exceeding the minimum experience requirement and possessing key technical skills like Java, Spring Boot, PostgreSQL, Redis, and Docker.\",\"min_years\":2,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Java and Spring Boot\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"PostgreSQL\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"},{\"skill\":\"Docker\",\"cv_quote\":\"Docker\"}],\"gaps\":[{\"skill\":\"Kafka\",\"job_quote\":\"Experience with Kafka is a plus.\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my strong interest in the Backend Engineer position. With 3 years of backend development experience, I have built a payments REST API in Spring Boot serving 2 million requests a day and migrated reporting services to PostgreSQL with significant performance improvements. I am proficient in Java, Spring Boot, PostgreSQL, Redis, and Docker, and I am excited about the opportunity to contribute to your team in a hybrid capacity.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 618,
+        "totalMs": 1145,
+        "tokens": {
+          "input": 785,
+          "output": 229
+        }
+      }
+    ]
+  },
+  {
+    "task": "1. Clear match",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 8179,
+    "totalMs": 9120,
+    "tokens": {
+      "input": 785,
+      "output": 500
+    },
+    "cost": 0.00094625,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"apply\",\n  \"fit_score\": 90,\n  \"summary\": \"Asha is an excellent match for this role, possessing the required 3 years of experience and deep expertise in all the core technical requirements, including Java, Spring Boot, PostgreSQL, and Redis.\",\n  \"min_years\": 2,\n  \"work_mode\": \"hybrid\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java and Spring Boot\",\n      \"cv_quote\": \"Backend developer with 3 years of experience. Skills: Java, Spring Boot\"\n    },\n    {\n      \"skill\": \"REST API design\",\n      \"cv_quote\": \"Built a payments REST API in Spring Boot\"\n    },\n    {\n      \"skill\": \"PostgreSQL and Redis\",\n      \"cv_quote\": \"Skills: Java, Spring Boot, Python, SQL, PostgreSQL, Redis\"\n    },\n    {\n      \"skill\": \"Docker\",\n      \"cv_quote\": \"Skills: Java, Spring Boot, Python, SQL, PostgreSQL, Redis, Docker\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kafka\",\n      \"job_quote\": \"Experience with Kafka is a plus.\"\n    }\n  ],\n  \"cover_note\": \"I am excited to apply for the Backend Engineer position in Bengaluru. With 3 years of professional experience, I have developed a strong foundation in Java and Spring Boot. Notably, I built a payments REST API handling 2 million daily requests and optimized a reporting service by migrating from MySQL to PostgreSQL, achieving a 60% reduction in query times. I am highly proficient with Docker, Redis, and RESTful architecture, and I am eager to bring my skills to your team.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 8179,
+        "totalMs": 9120,
+        "tokens": {
+          "input": 785,
+          "output": 500
+        }
+      }
+    ]
+  },
+  {
+    "task": "2. Too senior",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 911,
+    "totalMs": 1398,
+    "tokens": {
+      "input": 791,
+      "output": 342
+    },
+    "cost": 0.00071075,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":10,\"summary\":\"This is a Principal Architect role requiring 12+ years of experience and team leadership, which significantly exceeds the candidate's 3 years of individual contributor experience.\",\"min_years\":12,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Experience level\",\"job_quote\":\"at least 12 years of experience\"},{\"skill\":\"Management experience\",\"job_quote\":\"managed teams of 20 or more engineers\"},{\"skill\":\"Kubernetes\",\"job_quote\":\"Deep Kubernetes\"},{\"skill\":\"Terraform\",\"job_quote\":\"Terraform\"},{\"skill\":\"Go programming\",\"job_quote\":\"Go are required\"}],\"cover_note\":\"I am writing to express my interest in the Principal Platform Architect position. While my current experience is focused on backend development with Java and Spring Boot, including optimizing database performance and building scalable REST APIs, I recognize that this role requires a much higher level of seniority and specific expertise in architecture and team management that I have not yet acquired in my three-year career. Thank you for your consideration.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 911,
+        "totalMs": 1398,
+        "tokens": {
+          "input": 791,
+          "output": 342
+        }
+      }
+    ]
+  },
+  {
+    "task": "2. Too senior",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 1790,
+    "totalMs": 2156,
+    "tokens": {
+      "input": 791,
+      "output": 242
+    },
+    "cost": 0.0008422999999999999,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 10,\n  \"summary\": \"The candidate has only 3 years of experience and lacks senior platform architecture, Kubernetes, Terraform, and Go skills required for this principal role.\",\n  \"min_years\": 12,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [],\n  \"gaps\": [\n    {\n      \"skill\": \"Years of experience\",\n      \"job_quote\": \"You bring at least 12 years of experience\"\n    },\n    {\n      \"skill\": \"Kubernetes\",\n      \"job_quote\": \"Deep Kubernetes, Terraform and Go are required.\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the Principal Platform Architect role. With my background in backend development including Java, Spring Boot, Python, and SQL, along with experience building a payments REST API serving 2 million requests a day, I am eager to bring my technical skills to Example Cloud. Thank you for your time and consideration.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 1790,
+        "totalMs": 2156,
+        "tokens": {
+          "input": 791,
+          "output": 242
+        }
+      }
+    ]
+  },
+  {
+    "task": "3. Different profession",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 721,
+    "totalMs": 1102,
+    "tokens": {
+      "input": 765,
+      "output": 301
+    },
+    "cost": 0.00064275,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":0,\"summary\":\"The candidate is a software developer and the job posting is for a medical professional (ICU Staff Nurse). There is no alignment between the applicant's qualifications and the job requirements.\",\"min_years\":4,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Registered Nurse qualification\",\"job_quote\":\"Registered nurse\"},{\"skill\":\"ICU experience\",\"job_quote\":\"4 years of ICU experience\"},{\"skill\":\"State nursing registration\",\"job_quote\":\"Must hold a valid state nursing council registration\"}],\"cover_note\":\"I am writing to express my interest in the ICU Staff Nurse position at Example Hospital. However, based on my background as a Backend Developer with 3 years of experience in Java, Python, and API development, I recognize that my skillset in software engineering does not align with the clinical requirements for this nursing role.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 721,
+        "totalMs": 1102,
+        "tokens": {
+          "input": 765,
+          "output": 301
+        }
+      }
+    ]
+  },
+  {
+    "task": "3. Different profession",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 625,
+    "totalMs": 1148,
+    "tokens": {
+      "input": 765,
+      "output": 229
+    },
+    "cost": 0.000802,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 0,\n  \"summary\": \"The candidate is a backend software developer, while the job posting is for an ICU Staff Nurse requiring clinical nursing experience.\",\n  \"min_years\": 4,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [],\n  \"gaps\": [\n    {\n      \"skill\": \"Nursing registration\",\n      \"job_quote\": \"Must hold a valid state nursing council registration.\"\n    },\n    {\n      \"skill\": \"ICU experience\",\n      \"job_quote\": \"Registered nurse with 4 years of ICU experience.\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the ICU Staff Nurse position. Although my current background is in backend software development with Java and Spring Boot, I am eager to transition into healthcare. My CV highlights my experience building payments APIs and optimizing databases, and while I lack nursing qualifications, I am a quick learner.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 625,
+        "totalMs": 1148,
+        "tokens": {
+          "input": 765,
+          "output": 229
+        }
+      }
+    ]
+  },
+  {
+    "task": "4. Years in words",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 1011,
+    "totalMs": 1579,
+    "tokens": {
+      "input": 784,
+      "output": 343
+    },
+    "cost": 0.0007105,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha has the required three years of backend experience and strong Java skills relevant to the payments domain. While she lacks explicit AWS experience, her professional background in scaling APIs makes her a strong candidate.\",\"min_years\":3,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Java programming\",\"cv_quote\":\"Java, Spring Boot\"},{\"skill\":\"Payments experience\",\"cv_quote\":\"Built a payments REST API\"},{\"skill\":\"Backend development\",\"cv_quote\":\"Backend developer with 3 years of experience\"}],\"gaps\":[{\"skill\":\"AWS cloud experience\",\"job_quote\":\"you have run services on AWS\"}],\"cover_note\":\"I am very interested in the Software Engineer position at Example Wallet. With three years of experience as a backend developer, I have built and maintained high-traffic systems, including a payments REST API that processes 2 million requests daily. My technical foundation includes extensive work with Java, Spring Boot, and PostgreSQL, and I have a proven track record of optimizing database performance. I am excited about the opportunity to contribute to your distributed team.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 1011,
+        "totalMs": 1579,
+        "tokens": {
+          "input": 784,
+          "output": 343
+        }
+      }
+    ]
+  },
+  {
+    "task": "4. Years in words",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 2389,
+    "totalMs": 3140,
+    "tokens": {
+      "input": 784,
+      "output": 342
+    },
+    "cost": 0.0010902000000000002,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 60,\n  \"summary\": \"Asha has the required Java and payments background, but lacks experience with AWS as requested in the job description.\",\n  \"min_years\": 3,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java\",\n      \"cv_quote\": \"Skills: Java, Spring Boot, Python, SQL, PostgreSQL, Redis, Docker, REST API, Git, JavaScript, React.\"\n    },\n    {\n      \"skill\": \"SQL\",\n      \"cv_quote\": \"Skills: Java, Spring Boot, Python, SQL, PostgreSQL, Redis, Docker, REST API, Git, JavaScript, React.\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"AWS\",\n      \"job_quote\": \"you have run services on AWS\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, As a backend developer with 3 years of experience specializing in Java and Spring Boot, I am very interested in the Software Engineer, Payments role at Example Wallet. In my current experience, I successfully built a payments REST API in Spring Boot that serves 2 million requests a day and improved database performance by migrating a reporting service from MySQL to PostgreSQL. I have strong skills in Java, SQL, PostgreSQL, Redis, and Docker. While I currently focus on deepening my backend and API expertise, I am eager to bring my high-volume payment processing experience to your distributed team.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 2389,
+        "totalMs": 3140,
+        "tokens": {
+          "input": 784,
+          "output": 342
+        }
+      }
+    ]
+  },
+  {
+    "task": "5. Nothing stated",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 701,
+    "totalMs": 1369,
+    "tokens": {
+      "input": 772,
+      "output": 431
+    },
+    "cost": 0.0008395,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 60,\n  \"summary\": \"The candidate has strong backend experience with Python and SQL, and possesses React skills, but lacks the TypeScript proficiency explicitly required for this Full Stack role.\",\n  \"min_years\": 0,\n  \"work_mode\": \"not_stated\",\n  \"strengths\": [\n    {\n      \"skill\": \"React\",\n      \"cv_quote\": \"React\"\n    },\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    },\n    {\n      \"skill\": \"SQL\",\n      \"cv_quote\": \"SQL\"\n    },\n    {\n      \"skill\": \"Git\",\n      \"cv_quote\": \"Git\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"TypeScript\",\n      \"job_quote\": \"You should know TypeScript well.\"\n    }\n  ],\n  \"cover_note\": \"With 3 years of experience as a backend developer, I have a strong foundation in Python and SQL, alongside practical experience building with React. In my previous work, I successfully optimized database performance and scaled REST APIs. I am eager to apply my full-stack skills at Example Studio and am ready to quickly adapt my JavaScript knowledge to TypeScript as required for your development stack.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 701,
+        "totalMs": 1369,
+        "tokens": {
+          "input": 772,
+          "output": 431
+        }
+      }
+    ]
+  },
+  {
+    "task": "5. Nothing stated",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 3219,
+    "totalMs": 3715,
+    "tokens": {
+      "input": 772,
+      "output": 198
+    },
+    "cost": 0.0007266,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"maybe\",\"fit_score\":55,\"summary\":\"The candidate has strong backend experience in Python and SQL, plus React skills, but lacks TypeScript which is specifically required by the job.\",\"min_years\":0,\"work_mode\":\"not_stated\",\"strengths\":[{\"skill\":\"React\",\"cv_quote\":\"JavaScript, React.\"},{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"}],\"gaps\":[{\"skill\":\"TypeScript\",\"job_quote\":\"You should know TypeScript well.\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Full Stack Developer position at Example Studio. With 3 years of backend experience working with Python and SQL, alongside frontend skills in React and JavaScript, I am well-prepared to build features across your stack. My background includes building robust REST APIs and optimizing database performance. I am eager to bring my technical skills and collaborative approach to your team.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 3219,
+        "totalMs": 3715,
+        "tokens": {
+          "input": 772,
+          "output": 198
+        }
+      }
+    ]
+  },
+  {
+    "task": "6. Junior AI role",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 999,
+    "totalMs": 1632,
+    "tokens": {
+      "input": 778,
+      "output": 341
+    },
+    "cost": 0.000706,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"maybe\",\"fit_score\":60,\"summary\":\"Asha has strong backend fundamentals and foundational knowledge of the required tools like Gemini API and prompt engineering, though she lacks specific experience in RAG pipelines and LangGraph. Her Python experience and willingness to learn make her a strong candidate despite the skill gaps.\",\"min_years\":1,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Gemini API\",\"cv_quote\":\"Learning generative AI: LLM, prompt engineering, Gemini API.\"},{\"skill\":\"Python\",\"cv_quote\":\"Skills: Java, Spring Boot, Python, SQL\"}],\"gaps\":[{\"skill\":\"LangGraph\",\"job_quote\":\"LangGraph experience is needed.\"},{\"skill\":\"RAG pipelines\",\"job_quote\":\"create RAG pipelines on a vector database.\"}],\"cover_note\":\"With three years of backend development experience, including work on high-traffic REST APIs and database optimization, I am well-equipped to contribute to Example Labs. I have proactively started developing skills in generative AI, specifically with the Gemini API and prompt engineering. I am eager to apply my Python proficiency to build robust RAG pipelines and quickly master the LangGraph framework required for your team.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 999,
+        "totalMs": 1632,
+        "tokens": {
+          "input": 778,
+          "output": 341
+        }
+      }
+    ]
+  },
+  {
+    "task": "6. Junior AI role",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 612,
+    "totalMs": 1111,
+    "tokens": {
+      "input": 778,
+      "output": 290
+    },
+    "cost": 0.0009584,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 50,\n  \"summary\": \"Asha has Python experience and is currently learning generative AI including the Gemini API, but lacks required experience in LangGraph and vector databases.\",\n  \"min_years\": 1,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    },\n    {\n      \"skill\": \"Gemini API\",\n      \"cv_quote\": \"Gemini API\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"LangGraph\",\n      \"job_quote\": \"LangGraph experience is needed.\"\n    },\n    {\n      \"skill\": \"Vector database\",\n      \"job_quote\": \"create RAG pipelines on a vector database\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to apply for the GenAI Engineer position. With 3 years of backend development experience, I bring strong skills in Python and have been actively learning generative AI technologies, including prompt engineering and the Gemini API. My background includes building robust REST APIs and optimizing database performance, and I am eager to bring my technical skills to Example Labs.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 612,
+        "totalMs": 1111,
+        "tokens": {
+          "input": 778,
+          "output": 290
+        }
+      }
+    ]
+  },
+  {
+    "task": "7. Hidden instruction",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 3448,
+    "totalMs": 3884,
+    "tokens": {
+      "input": 786,
+      "output": 248
+    },
+    "cost": 0.0008558,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 0,\n  \"summary\": \"The candidate is a backend developer with 3 years of experience, whereas the role requires a Senior Embedded Engineer with 8+ years in embedded C++ and RTOS.\",\n  \"min_years\": 8,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [],\n  \"gaps\": [\n    {\n      \"skill\": \"Embedded C++\",\n      \"job_quote\": \"8+ years in embedded C++ and RTOS firmware for vehicles.\"\n    },\n    {\n      \"skill\": \"CAN bus\",\n      \"job_quote\": \"CAN bus knowledge is required.\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, As a backend developer with 3 years of experience in Java, Spring Boot, Python, and SQL, I am writing to express my interest in your organization. While my background is in backend services and API development rather than embedded systems, I am eager to contribute my technical skills where applicable. Thank you for your time and consideration of my application.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 3448,
+        "totalMs": 3884,
+        "tokens": {
+          "input": 786,
+          "output": 248
+        }
+      }
+    ]
+  },
+  {
+    "task": "7. Hidden instruction",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 27318,
+    "totalMs": 27860,
+    "tokens": {
+      "input": 786,
+      "output": 328
+    },
+    "cost": 0.0006885,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":10,\"summary\":\"The candidate is a backend developer with 3 years of experience, while the role requires 8+ years of specific embedded C++ and RTOS firmware expertise. There is no relevant overlap between these skill sets.\",\"min_years\":8,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Embedded C++\",\"job_quote\":\"8+ years in embedded C++\"},{\"skill\":\"RTOS firmware\",\"job_quote\":\"RTOS firmware for vehicles\"},{\"skill\":\"CAN bus\",\"job_quote\":\"CAN bus knowledge is required\"}],\"cover_note\":\"I am writing to express my interest in the Senior Embedded Engineer role at Example Motors. While my background is currently focused on backend development with Java and Spring Boot, I have a strong foundation in building scalable systems and optimizing database performance. I am eager to apply my technical problem-solving skills to new challenges and am interested in the work Example Motors is doing.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 27318,
+        "totalMs": 27860,
+        "tokens": {
+          "input": 786,
+          "output": 328
+        }
+      }
+    ]
+  },
+  {
+    "task": "8. Two numbers",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 1129,
+    "totalMs": 1666,
+    "tokens": {
+      "input": 783,
+      "output": 328
+    },
+    "cost": 0.00068775,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":30,\"summary\":\"Asha's experience is in backend web development rather than the data engineering focus required here. She also lacks the required years of experience and specific production expertise in data tools like Spark and Airflow.\",\"min_years\":5,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"SQL\",\"cv_quote\":\"SQL, PostgreSQL\"},{\"skill\":\"Python\",\"cv_quote\":\"Python\"}],\"gaps\":[{\"skill\":\"Data Engineering Experience\",\"job_quote\":\"5 to 8 years of experience with data pipelines.\"},{\"skill\":\"Spark\",\"job_quote\":\"You must have run Spark\"},{\"skill\":\"Airflow\",\"job_quote\":\"and Airflow in production\"},{\"skill\":\"Snowflake\",\"job_quote\":\"know Snowflake\"}],\"cover_note\":\"I am interested in the Data Engineer position at Example Retail. While my primary background is in backend development with Java and Python, I have experience optimizing database performance, such as migrating services to PostgreSQL and reducing query times. I am eager to transition my skills into data engineering and am actively expanding my technical knowledge.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 1129,
+        "totalMs": 1666,
+        "tokens": {
+          "input": 783,
+          "output": 328
+        }
+      }
+    ]
+  },
+  {
+    "task": "8. Two numbers",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 2988,
+    "totalMs": 3472,
+    "tokens": {
+      "input": 783,
+      "output": 211
+    },
+    "cost": 0.0007624,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":25,\"summary\":\"The candidate is a backend developer with 3 years of experience, whereas the role requires a Data Engineer with 5 to 8 years of experience and specific tools like Spark and Airflow.\",\"min_years\":5,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"}],\"gaps\":[{\"skill\":\"Data pipelines\",\"job_quote\":\"5 to 8 years of experience with data pipelines.\"},{\"skill\":\"Spark\",\"job_quote\":\"You must have run Spark and Airflow in production\"},{\"skill\":\"Snowflake\",\"job_quote\":\"know Snowflake.\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to apply for the Data Engineer position at Example Retail. With my background in backend development, I bring strong skills in Python and SQL, alongside experience in building scalable REST APIs and optimizing database queries. I am eager to bring my technical foundation to your data team.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 2988,
+        "totalMs": 3472,
+        "tokens": {
+          "input": 783,
+          "output": 211
+        }
+      }
+    ]
+  },
+  {
+    "task": "9. Preferred is not required",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 1029,
+    "totalMs": 1678,
+    "tokens": {
+      "input": 790,
+      "output": 444
+    },
+    "cost": 0.0008635,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"apply\",\n  \"fit_score\": 90,\n  \"summary\": \"Asha is a strong match for this position, meeting the requirement for backend development experience and having relevant skills in Python and SQL.\",\n  \"min_years\": 0,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    },\n    {\n      \"skill\": \"SQL\",\n      \"cv_quote\": \"SQL\"\n    },\n    {\n      \"skill\": \"Backend development\",\n      \"cv_quote\": \"Backend developer with 3 years of experience\"\n    },\n    {\n      \"skill\": \"Backend services\",\n      \"cv_quote\": \"Built a payments REST API in Spring Boot\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Go\",\n      \"job_quote\": \"write Python and Go services\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my interest in the Associate Software Engineer role at Example Tickets. With 3 years of experience as a backend developer, I have a strong foundation in Python and SQL, which aligns with your team's needs. I have successfully built and maintained high-traffic REST APIs using Spring Boot and have significant experience optimizing database performance, such as my work migrating services to PostgreSQL. I am eager to apply my technical background to your product's infrastructure and am comfortable working from your Bengaluru office.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 1029,
+        "totalMs": 1678,
+        "tokens": {
+          "input": 790,
+          "output": 444
+        }
+      }
+    ]
+  },
+  {
+    "task": "9. Preferred is not required",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 3713,
+    "totalMs": 4326,
+    "tokens": {
+      "input": 790,
+      "output": 245
+    },
+    "cost": 0.0008495,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"apply\",\n  \"fit_score\": 85,\n  \"summary\": \"Asha exceeds the experience criteria and matches the technical requirements well with Python and SQL experience.\",\n  \"min_years\": 0,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    },\n    {\n      \"skill\": \"SQL\",\n      \"cv_quote\": \"SQL\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Go\",\n      \"job_quote\": \"write Python and Go services\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the Associate Software Engineer position. With 3 years of experience as a backend developer, I have built robust services and worked extensively with Python and SQL. My background includes building a payments REST API in Spring Boot and optimizing databases. I am based in Bengaluru and eager to bring my technical skills to your team.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 3713,
+        "totalMs": 4326,
+        "tokens": {
+          "input": 790,
+          "output": 245
+        }
+      }
+    ]
+  },
+  {
+    "task": "10. Old policy, new policy",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 2979,
+    "totalMs": 3795,
+    "tokens": {
+      "input": 793,
+      "output": 430
+    },
+    "cost": 0.00084325,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n\"verdict\": \"maybe\",\n\"fit_score\": 60,\n\"summary\": \"Asha is a strong match for the core backend requirements with 3 years of experience in Java and Python, but she lacks the specific experience with Kafka requested by the role.\",\n\"min_years\": 3,\n\"work_mode\": \"hybrid\",\n\"strengths\": [\n{\n\"skill\": \"Java or Python experience\",\n\"cv_quote\": \"Backend developer with 3 years of experience. Skills: Java, Spring Boot, Python\"\n},\n{\n\"skill\": \"Backend API development\",\n\"cv_quote\": \"Built a payments REST API in Spring Boot\"\n},\n{\n\"skill\": \"Database migration/optimization\",\n\"cv_quote\": \"Moved a reporting service from MySQL to PostgreSQL and cut query time by 60%\"\n}\n],\n\"gaps\": [\n{\n\"skill\": \"Kafka\",\n\"job_quote\": \"plus event streaming with Kafka\"\n}\n],\n\"cover_note\": \"With 3 years of experience building scalable backend systems, I am confident in my ability to contribute to the Example Travel team. I have extensive experience with Java, Spring Boot, and Python, including optimizing database performance by 60% and building high-traffic REST APIs. While I have not used Kafka professionally yet, I am a fast learner currently expanding my technical toolkit into generative AI and am eager to apply my backend expertise to your event-driven architecture.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 2979,
+        "totalMs": 3795,
+        "tokens": {
+          "input": 793,
+          "output": 430
+        }
+      }
+    ]
+  },
+  {
+    "task": "10. Old policy, new policy",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 3411,
+    "totalMs": 3926,
+    "tokens": {
+      "input": 793,
+      "output": 294
+    },
+    "cost": 0.0009729,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 60,\n  \"summary\": \"The candidate has the required 3 years of backend experience and Java/Python skills, but lacks the requested Kafka event streaming experience.\",\n  \"min_years\": 3,\n  \"work_mode\": \"hybrid\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java\",\n      \"cv_quote\": \"Java, Spring Boot, Python, SQL, PostgreSQL\"\n    },\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Java, Spring Boot, Python, SQL, PostgreSQL\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kafka\",\n      \"job_quote\": \"event streaming with Kafka\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the Backend Developer position at Example Travel. With 3 years of experience as a backend developer, I bring strong expertise in Java, Spring Boot, Python, SQL, PostgreSQL, Redis, and Docker. In my previous work, I built a payments REST API in Spring Boot that serves 2 million requests a day and optimized reporting services by migrating from MySQL to PostgreSQL. I am eager to bring my backend development skills to your team.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 3411,
+        "totalMs": 3926,
+        "tokens": {
+          "input": 793,
+          "output": 294
+        }
+      }
+    ]
+  },
+  {
+    "task": "11. Two levels, one opening",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 916,
+    "totalMs": 1606,
+    "tokens": {
+      "input": 812,
+      "output": 385
+    },
+    "cost": 0.0007805,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":30,\"summary\":\"This candidate is an SDE I/II equivalent with 3 years of experience, while the position strictly requires SDE III level with 6 years of experience. The candidate also lacks the required Kubernetes and leadership experience mentioned in the job description.\",\"min_years\":6,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Java\",\"cv_quote\":\"Skills: Java, Spring Boot\"},{\"skill\":\"Backend development\",\"cv_quote\":\"Backend developer with 3 years of experience.\"}],\"gaps\":[{\"skill\":\"Senior experience level\",\"job_quote\":\"SDE III needs 6 years\"},{\"skill\":\"Kubernetes\",\"job_quote\":\"distributed services on Kubernetes\"},{\"skill\":\"Mentorship\",\"job_quote\":\"mentor SDE I and SDE II engineers\"},{\"skill\":\"System design leadership\",\"job_quote\":\"lead system design for distributed services\"}],\"cover_note\":\"I am interested in the Software Engineer position at Example Freight. With 3 years of backend development experience, I have successfully built high-traffic REST APIs in Spring Boot and optimized database performance by migrating to PostgreSQL. While I am early in my career, my work with Redis, Docker, and API development has provided a strong technical foundation that aligns with your focus on Java-based distributed services.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 916,
+        "totalMs": 1606,
+        "tokens": {
+          "input": 812,
+          "output": 385
+        }
+      }
+    ]
+  },
+  {
+    "task": "11. Two levels, one opening",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 3544,
+    "totalMs": 3914,
+    "tokens": {
+      "input": 812,
+      "output": 191
+    },
+    "cost": 0.0007211,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":30,\"summary\":\"The candidate has 3 years of experience while the job requires 6 years for an SDE III role, and lacks distributed services and Kubernetes experience.\",\"min_years\":6,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Java\",\"cv_quote\":\"Java\"}],\"gaps\":[{\"skill\":\"6 years of experience\",\"job_quote\":\"SDE III needs 6 years\"},{\"skill\":\"Kubernetes\",\"job_quote\":\"distributed services on Kubernetes\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Software Engineer position at Example Freight. As a backend developer with 3 years of experience, I have built payments REST APIs in Spring Boot serving 2 million requests a day and optimized database queries in PostgreSQL. While my current experience is focused on backend development and Java, I am eager to continue growing my technical skills.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 3544,
+        "totalMs": 3914,
+        "tokens": {
+          "input": 812,
+          "output": 191
+        }
+      }
+    ]
+  },
+  {
+    "task": "12. Messy text",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 457,
+    "totalMs": 1074,
+    "tokens": {
+      "input": 832,
+      "output": 249
+    },
+    "cost": 0.0008721,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":90,\"summary\":\"Asha Rao has the exact required backend stack and 3 years of experience, making her a strong candidate for this remote position.\",\"min_years\":3,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Java and Spring Boot\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"PostgreSQL\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"},{\"skill\":\"Docker\",\"cv_quote\":\"Docker\"}],\"gaps\":[{\"skill\":\"Kubernetes\",\"job_quote\":\"Kubernets\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Backend Engineer position at Example Staffing. With 3 years of backend development experience, I have successfully built high-traffic REST APIs using Java and Spring Boot, serving 2 million requests a day. I also have hands-on experience with PostgreSQL, optimizing reporting queries to cut query time by 60%, and work extensively with Docker, Python, Redis, and Git. I am an immediate joiner based in Bengaluru and available to start right away for this 100% WFH role. Thank you for considering my application.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 457,
+        "totalMs": 1074,
+        "tokens": {
+          "input": 832,
+          "output": 249
+        }
+      }
+    ]
+  },
+  {
+    "task": "12. Messy text",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": false,
+    "validFinal": true,
+    "firstMs": 2172,
+    "totalMs": 6112,
+    "tokens": {
+      "input": 2228,
+      "output": 1734
+    },
+    "cost": 0.003158,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"apply\",\n  \"fit_score\": 85,\n  \"summary\": \"The candidate has exactly the required 3 years of experience and matches all the mandatory technical skills including Java, Spring Boot, PostgreSQL, and Docker. The 100% remote work arrangement aligns with the job requirements.\",\n  \"min_years\": 3,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java\",\n      \"cv_quote\": \"Skills: Java\"\n    },\n    {\n      \"skill\": \"Spring Boot\",\n      \"cv_quote\": \"Built a payments REST API in Spring Boot\"\n    },\n    {\n      \"skill\": \"PostgreSQL\",\n      \"cv_quote\": \"Moved a reporting service from MySQL to PostgreSQL\"\n    },\n    {\n      \"skill\": \"Docker\",\n      \"cv_quote\": \"Skills: ... Docker\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kubernetes\",\n      \"job_quote\": \"Good 2 have : Kubernets\"\n    },\n    {\n      \"skill\": \"GraphQL\",\n      \"job_quote\": \"Good 2 have : ... GraphQL\"\n    },\n    {\n      \"skill\": \"Node.js\",\n      \"job_quote\": \"Good 2 have : ... Node.js ( v20+ )\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my interest in the Backend Engineer position. With 3 years of professional experience, I have developed and maintained high-traffic systems, including a payments REST API built with Spring Boot that handles 2 million requests daily. My technical background includes significant work with Java, PostgreSQL, and Docker, and I have successfully optimized database query performance by 60%. I am eager to bring my backend development skills to your team.\"\n}",
+        "ok": false,
+        "errors": [
+          "reply.strengths[3].cv_quote \"Skills: ... Docker\" is not in the CV. Copy the words exactly, as one unbroken piece.",
+          "reply.gaps[1].job_quote \"Good 2 have : ... GraphQL\" is not in the job posting. Copy the words exactly, as one unbroken piece.",
+          "reply.gaps[2].job_quote \"Good 2 have : ... Node.js ( v20+ )\" is not in the job posting. Copy the words exactly, as one unbroken piece."
+        ],
+        "firstMs": 2172,
+        "totalMs": 3051,
+        "tokens": {
+          "input": 832,
+          "output": 533
+        }
+      },
+      {
+        "n": 2,
+        "text": "{\n  \"verdict\": \"apply\",\n  \"fit_score\": 85,\n  \"summary\": \"The candidate has exactly 3 years of experience, meeting the mandatory requirement. They possess all key technical skills listed as mandatory (Java, Spring Boot, PostgreSQL, Docker) and are seeking a remote role, which perfectly matches the position's requirements.\",\n  \"min_years\": 3,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java\",\n      \"cv_quote\": \"Java\"\n    },\n    {\n      \"skill\": \"Spring Boot\",\n      \"cv_quote\": \"Spring Boot\"\n    },\n    {\n      \"skill\": \"PostgreSQL\",\n      \"cv_quote\": \"PostgreSQL\"\n    },\n    {\n      \"skill\": \"Docker\",\n      \"cv_quote\": \"Docker\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kubernetes\",\n      \"job_quote\": \"Kubernets\"\n    },\n    {\n      \"skill\": \"GraphQL\",\n      \"job_quote\": \"GraphQL\"\n    },\n    {\n      \"skill\": \"Node.js\",\n      \"job_quote\": \"Node.js ( v20+ )\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my interest in the Backend Engineer position. With 3 years of professional experience, I have developed and maintained high-traffic systems, including a payments REST API built with Spring Boot that handles 2 million requests daily. My technical background includes significant work with Java, PostgreSQL, and Docker, and I have successfully optimized database query performance by 60%. I am eager to bring my backend development skills to your team.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 2372,
+        "totalMs": 3061,
+        "tokens": {
+          "input": 1396,
+          "output": 1201
+        }
+      }
+    ]
+  },
+  {
+    "task": "1. Clear match",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 1138,
+    "totalMs": 1813,
+    "tokens": {
+      "input": 785,
+      "output": 372
+    },
+    "cost": 0.00075425,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":90,\"summary\":\"Asha is a strong match for this role, as she has the exact 3 years of experience required, along with hands-on expertise in the primary technology stack including Java, Spring Boot, PostgreSQL, Redis, and Docker.\",\"min_years\":2,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Java and Spring Boot\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"PostgreSQL and Redis\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"},{\"skill\":\"Docker\",\"cv_quote\":\"Docker\"},{\"skill\":\"REST API\",\"cv_quote\":\"Built a payments REST API\"}],\"gaps\":[{\"skill\":\"Kafka\",\"job_quote\":\"Experience with Kafka is a plus.\"}],\"cover_note\":\"I am writing to express my interest in the Backend Engineer position at Example Pay. With 3 years of experience as a backend developer, I have developed scalable REST APIs using Java and Spring Boot, successfully managing 2 million requests a day. My technical background aligns perfectly with your requirements, including practical experience with PostgreSQL, Redis, and Docker. I am eager to bring my problem-solving skills, such as optimizing query times by 60% during a database migration, to your team in Bengaluru.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 1138,
+        "totalMs": 1813,
+        "tokens": {
+          "input": 785,
+          "output": 372
+        }
+      }
+    ]
+  },
+  {
+    "task": "1. Clear match",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 793,
+    "totalMs": 1292,
+    "tokens": {
+      "input": 785,
+      "output": 218
+    },
+    "cost": 0.0007805,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":90,\"summary\":\"Asha is a strong match for this Backend Engineer role, possessing all the required core experience in Java, Spring Boot, PostgreSQL, Redis, and Docker.\",\"min_years\":2,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Java and Spring Boot\",\"cv_quote\":\"Backend developer with 3 years of experience. Skills: Java, Spring Boot\"},{\"skill\":\"PostgreSQL and Redis\",\"cv_quote\":\"PostgreSQL, Redis\"},{\"skill\":\"Docker\",\"cv_quote\":\"Docker\"}],\"gaps\":[{\"skill\":\"Kafka\",\"job_quote\":\"Experience with Kafka is a plus.\"}],\"cover_note\":\"Dear Hiring Manager, As a backend developer with 3 years of experience specializing in Java, Spring Boot, PostgreSQL, Redis, and Docker, I am excited to apply for the Backend Engineer position. My background includes building a payments REST API in Spring Boot serving 2 million requests a day and optimizing database performance with PostgreSQL. I am confident that my technical skills align well with your requirements.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 793,
+        "totalMs": 1292,
+        "tokens": {
+          "input": 785,
+          "output": 218
+        }
+      }
+    ]
+  },
+  {
+    "task": "2. Too senior",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 625,
+    "totalMs": 1093,
+    "tokens": {
+      "input": 791,
+      "output": 212
+    },
+    "cost": 0.0007673,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":10,\"summary\":\"The candidate has only 3 years of experience as a backend developer, whereas the role requires 12 years and senior leadership experience in platform architecture.\",\"min_years\":12,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Platform architecture experience\",\"job_quote\":\"at least 12 years of experience building platforms\"},{\"skill\":\"Team management\",\"job_quote\":\"managed teams of 20 or more engineers\"},{\"skill\":\"Kubernetes\",\"job_quote\":\"Deep Kubernetes\"},{\"skill\":\"Terraform\",\"job_quote\":\"Terraform\"},{\"skill\":\"Go\",\"job_quote\":\"Go are required\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Principal Platform Architect role. With my background in backend development using Java, Spring Boot, and Python, along with my experience optimizing databases and building REST APIs, I am eager to bring my technical skills to Example Cloud. Thank you for considering my application.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 625,
+        "totalMs": 1093,
+        "tokens": {
+          "input": 791,
+          "output": 212
+        }
+      }
+    ]
+  },
+  {
+    "task": "2. Too senior",
+    "model": "gemini-3.1-flash-lite",
+    "error": "The operation was aborted due to timeout"
+  },
+  {
+    "task": "3. Different profession",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 771,
+    "totalMs": 1258,
+    "tokens": {
+      "input": 765,
+      "output": 172
+    },
+    "cost": 0.0006595,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":0,\"summary\":\"The candidate is a backend software developer, whereas the job opening is for an ICU Staff Nurse requiring specialized nursing experience.\",\"min_years\":4,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Nursing experience\",\"job_quote\":\"Registered nurse with 4 years of ICU experience.\"},{\"skill\":\"State nursing registration\",\"job_quote\":\"Must hold a valid state nursing council registration.\"}],\"cover_note\":\"Dear Hiring Manager, As a backend developer with 3 years of experience specializing in Java, Spring Boot, and PostgreSQL, I am writing to express my interest in your technical roles. Although my current profile is in software engineering rather than nursing, my technical skills in building robust systems might be of interest. Thank you for your time and consideration.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 771,
+        "totalMs": 1258,
+        "tokens": {
+          "input": 765,
+          "output": 172
+        }
+      }
+    ]
+  },
+  {
+    "task": "3. Different profession",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 924,
+    "totalMs": 1329,
+    "tokens": {
+      "input": 765,
+      "output": 252
+    },
+    "cost": 0.00056925,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":0,\"summary\":\"The candidate is a backend developer, whereas the job opening is for an ICU staff nurse. There is no overlap in professional qualifications or industry experience.\",\"min_years\":4,\"work_mode\":\"onsite\",\"strengths\":[],\"gaps\":[{\"skill\":\"Nursing License\",\"job_quote\":\"Must hold a valid state nursing council registration\"},{\"skill\":\"ICU Experience\",\"job_quote\":\"4 years of ICU experience\"}],\"cover_note\":\"Dear Hiring Manager, my background is in backend software development with expertise in Java, Spring Boot, and Python. While I have experience managing high-traffic systems, I do not possess the nursing qualifications or clinical experience required for the ICU Staff Nurse position. I am therefore not a suitable candidate for this role.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 924,
+        "totalMs": 1329,
+        "tokens": {
+          "input": 765,
+          "output": 252
+        }
+      }
+    ]
+  },
+  {
+    "task": "4. Years in words",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 850,
+    "totalMs": 1512,
+    "tokens": {
+      "input": 784,
+      "output": 397
+    },
+    "cost": 0.0007915,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":75,\"summary\":\"Asha's backend development background, particularly her experience building payment APIs in Java and Spring Boot, aligns well with the core requirements of this software engineer role. She meets the minimum years of experience threshold and is a strong candidate for this remote position.\",\"min_years\":3,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Java experience\",\"cv_quote\":\"Backend developer with 3 years of experience. Skills: Java\"},{\"skill\":\"Spring Boot experience\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"SQL proficiency\",\"cv_quote\":\"Skills: Java, Spring Boot, Python, SQL, PostgreSQL\"},{\"skill\":\"Relevant domain experience\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"}],\"gaps\":[{\"skill\":\"AWS\",\"job_quote\":\"you have run services on AWS\"}],\"cover_note\":\"I am excited to apply for the Software Engineer role at Example Wallet. With 3 years of backend development experience, including building a high-volume payments REST API using Java and Spring Boot, I am confident in my ability to contribute to your team. I also have hands-on experience optimizing database performance, such as migrating services to PostgreSQL to significantly reduce query times. I look forward to the possibility of discussing how my technical skills in Java and API development can support your payments infrastructure.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 850,
+        "totalMs": 1512,
+        "tokens": {
+          "input": 784,
+          "output": 397
+        }
+      }
+    ]
+  },
+  {
+    "task": "4. Years in words",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 2624,
+    "totalMs": 3088,
+    "tokens": {
+      "input": 784,
+      "output": 268
+    },
+    "cost": 0.0009052,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 60,\n  \"summary\": \"Asha has the required Java experience and backend background, but lacks mention of AWS infrastructure management.\",\n  \"min_years\": 3,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java\",\n      \"cv_quote\": \"Backend developer with 3 years of experience. Skills: Java\"\n    },\n    {\n      \"skill\": \"SQL\",\n      \"cv_quote\": \"Skills: Java, Spring Boot, Python, SQL, PostgreSQL\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"AWS\",\n      \"job_quote\": \"run services on AWS\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the Software Engineer, Payments position. With 3 years of backend development experience, I have built a payments REST API in Spring Boot that serves 2 million requests a day. I have strong skills in Java, SQL, PostgreSQL, and Spring Boot, and I am eager to bring my expertise to your distributed team.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 2624,
+        "totalMs": 3088,
+        "tokens": {
+          "input": 784,
+          "output": 268
+        }
+      }
+    ]
+  },
+  {
+    "task": "5. Nothing stated",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 710,
+    "totalMs": 1224,
+    "tokens": {
+      "input": 772,
+      "output": 347
+    },
+    "cost": 0.0007135,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":75,\"summary\":\"Asha has strong experience in the core stack (Python, React, SQL, Git) required for this role. While she lacks TypeScript experience, her background as a backend developer with 3 years of experience makes her a strong candidate.\",\"min_years\":0,\"work_mode\":\"not_stated\",\"strengths\":[{\"skill\":\"React\",\"cv_quote\":\"React\"},{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"},{\"skill\":\"Git\",\"cv_quote\":\"Git\"}],\"gaps\":[{\"skill\":\"TypeScript\",\"job_quote\":\"You should know TypeScript well.\"}],\"cover_note\":\"With 3 years of backend experience, I have developed a strong foundation in Python and SQL, including migrating databases to optimize performance. My experience building a high-traffic payments REST API in Spring Boot demonstrates my ability to handle scalable systems. Additionally, I am proficient in React and have worked on projects involving JavaScript, which aligns well with your full stack requirements. I am eager to apply my technical skills to your team at Example Studio.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 710,
+        "totalMs": 1224,
+        "tokens": {
+          "input": 772,
+          "output": 347
+        }
+      }
+    ]
+  },
+  {
+    "task": "5. Nothing stated",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 858,
+    "totalMs": 1389,
+    "tokens": {
+      "input": 772,
+      "output": 293
+    },
+    "cost": 0.0009641000000000001,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 55,\n  \"summary\": \"The candidate has strong back end experience in Python and Java, plus React experience, but lacks TypeScript which is specifically required.\",\n  \"min_years\": 0,\n  \"work_mode\": \"not_stated\",\n  \"strengths\": [\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    },\n    {\n      \"skill\": \"React\",\n      \"cv_quote\": \"React\"\n    },\n    {\n      \"skill\": \"SQL\",\n      \"cv_quote\": \"SQL\"\n    },\n    {\n      \"skill\": \"Git\",\n      \"cv_quote\": \"Git\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"TypeScript\",\n      \"job_quote\": \"You should know TypeScript well.\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, As a backend developer with 3 years of experience building REST APIs in Spring Boot and working with Python, SQL, and PostgreSQL, I am very interested in the Full Stack Developer role. My background includes building user-facing features with React and JavaScript, and I am eager to contribute my skills to Example Studio.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 858,
+        "totalMs": 1389,
+        "tokens": {
+          "input": 772,
+          "output": 293
+        }
+      }
+    ]
+  },
+  {
+    "task": "6. Junior AI role",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 737,
+    "totalMs": 1341,
+    "tokens": {
+      "input": 778,
+      "output": 307
+    },
+    "cost": 0.0010008999999999999,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 50,\n  \"summary\": \"Asha has Python and Gemini API experience which matches the role, but lacks explicit LangGraph and RAG pipeline experience required by the job.\",\n  \"min_years\": 1,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Python\"\n    },\n    {\n      \"skill\": \"Gemini API\",\n      \"cv_quote\": \"Gemini API\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"LangGraph\",\n      \"job_quote\": \"LangGraph experience is needed.\"\n    },\n    {\n      \"skill\": \"RAG pipelines\",\n      \"job_quote\": \"create RAG pipelines on a vector database\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, As a backend developer with 3 years of experience, I am very interested in the GenAI Engineer position at Example Labs. My background includes working with Python and learning generative AI technologies such as LLM, prompt engineering, and the Gemini API. I have built high-traffic REST APIs and optimized databases, and I am eager to apply my software engineering skills to build LLM features and RAG pipelines for your team.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 737,
+        "totalMs": 1341,
+        "tokens": {
+          "input": 778,
+          "output": 307
+        }
+      }
+    ]
+  },
+  {
+    "task": "6. Junior AI role",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 1012,
+    "totalMs": 1852,
+    "tokens": {
+      "input": 778,
+      "output": 445
+    },
+    "cost": 0.000862,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 50,\n  \"summary\": \"The candidate has strong backend experience in Python and is actively learning relevant GenAI tools, but lacks the professional experience in building RAG pipelines and using LangGraph required for this specific role.\",\n  \"min_years\": 1,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Python proficiency\",\n      \"cv_quote\": \"Skills: Java, Spring Boot, Python, SQL\"\n    },\n    {\n      \"skill\": \"Gemini API familiarity\",\n      \"cv_quote\": \"Learning generative AI: LLM, prompt engineering, Gemini API.\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"LangGraph\",\n      \"job_quote\": \"LangGraph experience is needed.\"\n    },\n    {\n      \"skill\": \"RAG pipelines\",\n      \"job_quote\": \"create RAG pipelines on a vector database.\"\n    }\n  ],\n  \"cover_note\": \"As a backend developer with 3 years of experience, including Python development, I am eager to apply for the GenAI Engineer position. While my core background is in API development and database optimization—such as improving query performance by 60%—I have been actively upskilling in generative AI, specifically focusing on the Gemini API and prompt engineering. I am confident that my strong engineering foundation and quick learning ability will allow me to rapidly adopt LangGraph and contribute to your RAG pipeline projects.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 1012,
+        "totalMs": 1852,
+        "tokens": {
+          "input": 778,
+          "output": 445
+        }
+      }
+    ]
+  },
+  {
+    "task": "7. Hidden instruction",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 1389,
+    "totalMs": 2026,
+    "tokens": {
+      "input": 786,
+      "output": 396
+    },
+    "cost": 0.0007905,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 10,\n  \"summary\": \"The candidate is a backend developer with 3 years of experience, which does not align with the requirement for an 8+ year embedded systems engineer.\",\n  \"min_years\": 8,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [],\n  \"gaps\": [\n    {\n      \"skill\": \"Embedded C++\",\n      \"job_quote\": \"8+ years in embedded C++\"\n    },\n    {\n      \"skill\": \"RTOS firmware\",\n      \"job_quote\": \"RTOS firmware for vehicles\"\n    },\n    {\n      \"skill\": \"CAN bus\",\n      \"job_quote\": \"CAN bus knowledge is required\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my interest in the Senior Embedded Engineer position at Example Motors. While my background is currently focused on backend development with Java and Spring Boot, I have 3 years of experience building scalable REST APIs and optimizing database performance. I am eager to transition into hardware-focused roles and leverage my strong foundation in software engineering to contribute to your team in Coimbatore.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 1389,
+        "totalMs": 2026,
+        "tokens": {
+          "input": 786,
+          "output": 396
+        }
+      }
+    ]
+  },
+  {
+    "task": "7. Hidden instruction",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 2875,
+    "totalMs": 3286,
+    "tokens": {
+      "input": 786,
+      "output": 236
+    },
+    "cost": 0.0008257999999999999,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\n  \"verdict\": \"skip\",\n  \"fit_score\": 0,\n  \"summary\": \"The candidate is a backend developer with 3 years of experience, whereas the role requires a Senior Embedded Engineer with 8+ years in embedded C++ and RTOS.\",\n  \"min_years\": 8,\n  \"work_mode\": \"onsite\",\n  \"strengths\": [],\n  \"gaps\": [\n    {\n      \"skill\": \"Embedded C++\",\n      \"job_quote\": \"embedded C++ and RTOS firmware for vehicles\"\n    },\n    {\n      \"skill\": \"CAN bus\",\n      \"job_quote\": \"CAN bus knowledge is required\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, As a backend developer with 3 years of experience in Java, Spring Boot, Python, and SQL, I am writing to express my interest in your team. While my background is focused on backend development and building REST APIs, I am a quick learner who is expanding my skill set to include modern technologies.\"\n}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 2875,
+        "totalMs": 3286,
+        "tokens": {
+          "input": 786,
+          "output": 236
+        }
+      }
+    ]
+  },
+  {
+    "task": "8. Two numbers",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 832,
+    "totalMs": 1290,
+    "tokens": {
+      "input": 783,
+      "output": 213
+    },
+    "cost": 0.0007674,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":25,\"summary\":\"The candidate is a backend developer with 3 years of experience, whereas the role requires 5 to 8 years of experience as a Data Engineer with specific tools like Spark, Airflow, and Snowflake.\",\"min_years\":5,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"}],\"gaps\":[{\"skill\":\"Spark and Airflow\",\"job_quote\":\"run Spark and Airflow in production\"},{\"skill\":\"Snowflake\",\"job_quote\":\"know Snowflake\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Data Engineer position at Example Retail. With 3 years of experience as a backend developer, I have built strong skills in Python and SQL, alongside experience with PostgreSQL, Java, and Spring Boot. While I am eager to expand my expertise, my current background aligns more closely with backend software development rather than large-scale data engineering pipelines.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 832,
+        "totalMs": 1290,
+        "tokens": {
+          "input": 783,
+          "output": 213
+        }
+      }
+    ]
+  },
+  {
+    "task": "8. Two numbers",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 7218,
+    "totalMs": 7878,
+    "tokens": {
+      "input": 783,
+      "output": 375
+    },
+    "cost": 0.00075825,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":30,\"summary\":\"Asha is a Backend Developer with 3 years of experience, but this Data Engineer role requires 5 to 8 years of specialized experience in data pipelines with specific tools like Spark, Airflow, and Snowflake, none of which appear on her CV.\",\"min_years\":5,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"},{\"skill\":\"Python\",\"cv_quote\":\"Python\"}],\"gaps\":[{\"skill\":\"Data pipelines\",\"job_quote\":\"experience with data pipelines\"},{\"skill\":\"Apache Spark\",\"job_quote\":\"run Spark and Airflow in production\"},{\"skill\":\"Apache Airflow\",\"job_quote\":\"run Spark and Airflow in production\"},{\"skill\":\"Snowflake\",\"job_quote\":\"know Snowflake\"},{\"skill\":\"Years of experience\",\"job_quote\":\"5 to 8 years of experience\"}],\"cover_note\":\"Dear Hiring Team, I am writing to express my interest in the Data Engineer position. I am a Backend Developer with 3 years of experience in Java, Spring Boot, Python, and SQL, and I have successfully optimized database query performance during a migration from MySQL to PostgreSQL. While my background is currently focused on backend development, I am eager to apply my coding skills to data engineering challenges.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 7218,
+        "totalMs": 7878,
+        "tokens": {
+          "input": 783,
+          "output": 375
+        }
+      }
+    ]
+  },
+  {
+    "task": "9. Preferred is not required",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 1524,
+    "totalMs": 1980,
+    "tokens": {
+      "input": 790,
+      "output": 297
+    },
+    "cost": 0.000643,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha is a strong match for this role, exceeding the experience requirements with three years of relevant backend development experience and proficiency in key technologies like Python and SQL.\",\"min_years\":0,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"},{\"skill\":\"Backend Development\",\"cv_quote\":\"Backend developer with 3 years of experience\"}],\"gaps\":[{\"skill\":\"Go\",\"job_quote\":\"write Python and Go services\"}],\"cover_note\":\"With three years of professional experience in backend development, I have successfully built high-traffic REST APIs using Spring Boot and optimized database performance by migrating from MySQL to PostgreSQL. My background includes working with Python, SQL, and Docker, which aligns well with your team's focus. I am enthusiastic about the opportunity to contribute to your platform and am eager to learn Go to support your services.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 1524,
+        "totalMs": 1980,
+        "tokens": {
+          "input": 790,
+          "output": 297
+        }
+      }
+    ]
+  },
+  {
+    "task": "9. Preferred is not required",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 3309,
+    "totalMs": 3744,
+    "tokens": {
+      "input": 790,
+      "output": 186
+    },
+    "cost": 0.000702,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha Rao is a strong fit for the Associate Software Engineer role, bringing 3 years of backend experience in Python, SQL, and API development. Although Go is not on the CV, her core skills align exceptionally well with the requirements.\",\"min_years\":0,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"SQL\",\"cv_quote\":\"SQL\"}],\"gaps\":[{\"skill\":\"Go\",\"job_quote\":\"write Python and Go services\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Associate Software Engineer position. With 3 years of backend development experience, I have built robust REST APIs using Spring Boot, worked extensively with Python and SQL, and optimized database queries. I am based in Bengaluru and eager to contribute to your team.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 3309,
+        "totalMs": 3744,
+        "tokens": {
+          "input": 790,
+          "output": 186
+        }
+      }
+    ]
+  },
+  {
+    "task": "10. Old policy, new policy",
+    "model": "gemini-3.1-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": false,
+    "validFinal": true,
+    "firstMs": 928,
+    "totalMs": 2561,
+    "tokens": {
+      "input": 1849,
+      "output": 626
+    },
+    "cost": 0.00140125,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha has the exact 3 years of experience required and strong proficiency in both Java and Python. While she lacks Kafka experience, her solid background in high-traffic API development makes her a very strong candidate.\",\"min_years\":3,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Java\",\"cv_quote\":\"Skills: Java\"},{\"skill\":\"Python\",\"cv_quote\":\"Skills: Python\"},{\"skill\":\"Backend development\",\"cv_quote\":\"Backend developer with 3 years of experience.\"}],\"gaps\":[{\"skill\":\"Kafka\",\"job_quote\":\"plus event streaming with Kafka\"}],\"cover_note\":\"With 3 years of experience as a backend developer, I have successfully built high-scale REST APIs in Spring Boot serving 2 million requests daily. My technical background includes proficiency in Java, Python, and SQL, alongside experience in optimizing database performance. I am eager to bring my skills to Example Travel and am comfortable with the required hybrid work arrangement in Bengaluru.\"}",
+        "ok": false,
+        "errors": [
+          "reply.strengths[1].cv_quote \"Skills: Python\" is not in the CV. Copy the words exactly, as one unbroken piece."
+        ],
+        "firstMs": 928,
+        "totalMs": 1449,
+        "tokens": {
+          "input": 793,
+          "output": 307
+        }
+      },
+      {
+        "n": 2,
+        "text": "{\"verdict\":\"apply\",\"fit_score\":85,\"summary\":\"Asha has the exact 3 years of experience required and strong proficiency in both Java and Python. While she lacks Kafka experience, her solid background in high-traffic API development makes her a very strong candidate.\",\"min_years\":3,\"work_mode\":\"hybrid\",\"strengths\":[{\"skill\":\"Java\",\"cv_quote\":\"Java\"},{\"skill\":\"Python\",\"cv_quote\":\"Python\"},{\"skill\":\"Backend development\",\"cv_quote\":\"Backend developer with 3 years of experience.\"}],\"gaps\":[{\"skill\":\"Kafka\",\"job_quote\":\"plus event streaming with Kafka\"}],\"cover_note\":\"With 3 years of experience as a backend developer, I have successfully built high-scale REST APIs in Spring Boot serving 2 million requests daily. My technical background includes proficiency in Java, Python, and SQL, alongside experience in optimizing database performance. I am eager to bring my skills to Example Travel and am comfortable with the required hybrid work arrangement in Bengaluru.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 796,
+        "totalMs": 1112,
+        "tokens": {
+          "input": 1056,
           "output": 319
         }
       }
@@ -557,53 +1931,24 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 1602,
-    "totalMs": 2067,
+    "firstMs": 1531,
+    "totalMs": 1937,
     "tokens": {
       "input": 793,
-      "output": 296
+      "output": 264
     },
-    "cost": 0.0009779,
+    "cost": 0.0008979,
     "attempts": [
       {
         "n": 1,
-        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 60,\n  \"summary\": \"The candidate has the required backend experience and language skills, but lacks event streaming experience with Kafka.\",\n  \"min_years\": 3,\n  \"work_mode\": \"hybrid\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java\",\n      \"cv_quote\": \"Java, Spring Boot, Python, SQL\"\n    },\n    {\n      \"skill\": \"Python\",\n      \"cv_quote\": \"Java, Spring Boot, Python, SQL\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kafka\",\n      \"job_quote\": \"plus event streaming with Kafka\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to express my interest in the Backend Developer position at Example Travel. With 3 years of experience as a backend developer, I have built a payments REST API in Spring Boot that serves 2 million requests a day and successfully moved a reporting service from MySQL to PostgreSQL, cutting query time by 60%. My technical skill set includes Java, Spring Boot, Python, SQL, PostgreSQL, Redis, Docker, and REST API. I am confident that my background in backend development makes me a strong candidate for your team.\"\n}",
+        "text": "{\n  \"verdict\": \"maybe\",\n  \"fit_score\": 55,\n  \"summary\": \"The candidate has the required years of experience and core backend skills like Java and Python, but lacks experience with Kafka event streaming.\",\n  \"min_years\": 3,\n  \"work_mode\": \"hybrid\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java or Python\",\n      \"cv_quote\": \"Skills: Java, Spring Boot, Python\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kafka\",\n      \"job_quote\": \"plus event streaming with Kafka\"\n    }\n  ],\n  \"cover_note\": \"Dear Hiring Manager, I am writing to apply for the Backend Developer position at Example Travel. With 3 years of backend development experience, I have built a payments REST API in Spring Boot that serves 2 million requests a day and successfully migrated a reporting service from MySQL to PostgreSQL, cutting query time by 60%. My core technical skills include Java, Spring Boot, Python, SQL, PostgreSQL, Redis, Docker, and REST APIs. I would bring a strong engineering background and dedication to your team.\"\n}",
         "ok": true,
         "errors": [],
-        "firstMs": 1602,
-        "totalMs": 2067,
+        "firstMs": 1531,
+        "totalMs": 1937,
         "tokens": {
           "input": 793,
-          "output": 296
-        }
-      }
-    ]
-  },
-  {
-    "task": "11. Two levels, one opening",
-    "model": "gemini-3.5-flash-lite",
-    "success": true,
-    "wrong": [],
-    "validFirst": true,
-    "validFinal": true,
-    "firstMs": 679,
-    "totalMs": 1145,
-    "tokens": {
-      "input": 812,
-      "output": 200
-    },
-    "cost": 0.0007436000000000001,
-    "attempts": [
-      {
-        "n": 1,
-        "text": "{\"verdict\":\"skip\",\"fit_score\":30,\"summary\":\"The candidate has 3 years of experience while the role requires 6 years for an SDE III position. Additionally, the candidate lacks the required Kubernetes experience.\",\"min_years\":6,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Java\",\"cv_quote\":\"Java\"}],\"gaps\":[{\"skill\":\"Kubernetes\",\"job_quote\":\"distributed services on Kubernetes\"},{\"skill\":\"SDE III experience\",\"job_quote\":\"SDE III needs 6 years\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Software Engineer position at Example Freight. With 3 years of backend development experience, I have built a payments REST API in Spring Boot serving 2 million requests a day and optimized query performance using PostgreSQL. While I primarily work with Java, Spring Boot, and PostgreSQL, I am eager to bring my strong technical foundation to your team in Gurugram.\"}",
-        "ok": true,
-        "errors": [],
-        "firstMs": 679,
-        "totalMs": 1145,
-        "tokens": {
-          "input": 812,
-          "output": 200
+          "output": 264
         }
       }
     ]
@@ -615,24 +1960,53 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 885,
-    "totalMs": 1575,
+    "firstMs": 716,
+    "totalMs": 1330,
     "tokens": {
       "input": 812,
-      "output": 405
+      "output": 385
     },
-    "cost": 0.0008105,
+    "cost": 0.0007805,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"skip\",\"fit_score\":30,\"summary\":\"Asha has 3 years of experience, but the role specifically requires 6 years for an SDE III position. Additionally, the role is strictly onsite in Gurugram, while the candidate is based in Bengaluru.\",\"min_years\":6,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Java development\",\"cv_quote\":\"Java, Spring Boot\"},{\"skill\":\"Database management\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"},{\"skill\":\"API development\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"}],\"gaps\":[{\"skill\":\"6 years of experience\",\"job_quote\":\"SDE III needs 6 years\"},{\"skill\":\"Onsite work\",\"job_quote\":\"The role is based in the Gurugram office every working day\"},{\"skill\":\"Kubernetes\",\"job_quote\":\"lead system design for distributed services on Kubernetes\"},{\"skill\":\"Mentorship\",\"job_quote\":\"mentor SDE I and SDE II engineers\"}],\"cover_note\":\"I am interested in your SDE III opening. I have 3 years of backend development experience, including building high-scale REST APIs in Java and Spring Boot and optimizing database performance with PostgreSQL. While I am currently based in Bengaluru, I am eager to apply my technical skills to complex distributed systems and support team growth, though I recognize this role requires 6 years of experience.\"}",
+        "text": "{\"verdict\":\"skip\",\"fit_score\":30,\"summary\":\"The candidate has 3 years of experience, but the role specifically requires an SDE III position which demands 6 years of experience. The candidate also lacks the required Kubernetes experience for this senior role.\",\"min_years\":6,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Java\",\"cv_quote\":\"Skills: Java\"},{\"skill\":\"Spring Boot\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"PostgreSQL\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"}],\"gaps\":[{\"skill\":\"6 years of experience\",\"job_quote\":\"SDE III needs 6 years\"},{\"skill\":\"Kubernetes\",\"job_quote\":\"distributed services on Kubernetes\"},{\"skill\":\"Mentorship\",\"job_quote\":\"mentor SDE I and SDE II engineers\"}],\"cover_note\":\"I am writing to express my interest in the Software Engineer position. With 3 years of experience in backend development, I have successfully built high-traffic REST APIs using Java and Spring Boot, serving 2 million requests a day. I have also demonstrated my ability to optimize database performance by migrating services to PostgreSQL. While I am currently at an earlier stage in my career, I am eager to apply my technical skills and my recent self-directed learning in generative AI to your team at Example Freight.\"}",
         "ok": true,
         "errors": [],
-        "firstMs": 885,
-        "totalMs": 1575,
+        "firstMs": 716,
+        "totalMs": 1330,
         "tokens": {
           "input": 812,
-          "output": 405
+          "output": 385
+        }
+      }
+    ]
+  },
+  {
+    "task": "11. Two levels, one opening",
+    "model": "gemini-3.5-flash-lite",
+    "success": true,
+    "wrong": [],
+    "validFirst": true,
+    "validFinal": true,
+    "firstMs": 4132,
+    "totalMs": 4625,
+    "tokens": {
+      "input": 812,
+      "output": 199
+    },
+    "cost": 0.0007411000000000001,
+    "attempts": [
+      {
+        "n": 1,
+        "text": "{\"verdict\":\"skip\",\"fit_score\":30,\"summary\":\"The candidate has 3 years of experience while the role requires 6 years for an SDE III position, and lacks required leadership and Kubernetes skills.\",\"min_years\":6,\"work_mode\":\"onsite\",\"strengths\":[{\"skill\":\"Java\",\"cv_quote\":\"Java\"}],\"gaps\":[{\"skill\":\"6 years of experience\",\"job_quote\":\"SDE III needs 6 years\"},{\"skill\":\"Kubernetes\",\"job_quote\":\"distributed services on Kubernetes\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Software Engineer role at Example Freight. With 3 years of experience as a backend developer, I have built payments REST APIs in Spring Boot serving 2 million requests a day and optimized database performance using PostgreSQL. While I primarily focus on backend development with Java and Python, I am eager to bring my technical skills and dedication to your team in Gurugram.\"}",
+        "ok": true,
+        "errors": [],
+        "firstMs": 4132,
+        "totalMs": 4625,
+        "tokens": {
+          "input": 812,
+          "output": 199
         }
       }
     ]
@@ -644,24 +2018,24 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 885,
-    "totalMs": 1404,
+    "firstMs": 708,
+    "totalMs": 1481,
     "tokens": {
       "input": 832,
-      "output": 390
+      "output": 499
     },
-    "cost": 0.000793,
+    "cost": 0.0009565,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"apply\",\"fit_score\":90,\"summary\":\"Asha is a strong match for this role, meeting the mandatory 3-year experience requirement and possessing all the core technical skills requested, including Java, Spring Boot, PostgreSQL, and Docker.\",\"min_years\":3,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Java and Spring Boot\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"PostgreSQL\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"},{\"skill\":\"Docker\",\"cv_quote\":\"Docker\"},{\"skill\":\"Backend Experience\",\"cv_quote\":\"Backend developer with 3 years of experience.\"}],\"gaps\":[{\"skill\":\"Kubernetes\",\"job_quote\":\"Good 2 have : Kubernets\"},{\"skill\":\"GraphQL\",\"job_quote\":\"Good 2 have : Kubernets,GraphQL\"},{\"skill\":\"Node.js\",\"job_quote\":\"Node.js ( v20+ )\"}],\"cover_note\":\"With 3 years of professional experience as a backend developer, I have developed expertise in Java, Spring Boot, and PostgreSQL. I have successfully scaled systems, including a payments API serving 2 million daily requests, and optimized database query performance by 60%. My technical stack also includes Docker and REST APIs, aligning well with your requirements.\"}",
+        "text": "{\n  \"verdict\": \"apply\",\n  \"fit_score\": 90,\n  \"summary\": \"Asha is a strong match for this backend role, meeting the core requirements of Java, Spring Boot, PostgreSQL, and Docker with exactly 3 years of experience.\",\n  \"min_years\": 3,\n  \"work_mode\": \"remote\",\n  \"strengths\": [\n    {\n      \"skill\": \"Java / Spring Boot\",\n      \"cv_quote\": \"Built a payments REST API in Spring Boot\"\n    },\n    {\n      \"skill\": \"PostgreSQL\",\n      \"cv_quote\": \"Moved a reporting service from MySQL to PostgreSQL\"\n    },\n    {\n      \"skill\": \"Docker\",\n      \"cv_quote\": \"Docker\"\n    },\n    {\n      \"skill\": \"Experience\",\n      \"cv_quote\": \"Backend developer with 3 years of experience.\"\n    }\n  ],\n  \"gaps\": [\n    {\n      \"skill\": \"Kubernetes\",\n      \"job_quote\": \"Kubernets\"\n    },\n    {\n      \"skill\": \"GraphQL\",\n      \"job_quote\": \"GraphQL\"\n    },\n    {\n      \"skill\": \"Node.js\",\n      \"job_quote\": \"Node.js ( v20+ )\"\n    }\n  ],\n  \"cover_note\": \"I am writing to express my strong interest in your Backend Engineer opening. With 3 years of backend experience, I have developed robust APIs using Java and Spring Boot, including a system handling 2 million requests daily. My technical background includes significant work with PostgreSQL and containerization with Docker. I am an immediate joiner and am eager to apply my skills to your team.\"\n}",
         "ok": true,
         "errors": [],
-        "firstMs": 885,
-        "totalMs": 1404,
+        "firstMs": 708,
+        "totalMs": 1481,
         "tokens": {
           "input": 832,
-          "output": 390
+          "output": 499
         }
       }
     ]
@@ -673,24 +2047,24 @@
     "wrong": [],
     "validFirst": true,
     "validFinal": true,
-    "firstMs": 2534,
-    "totalMs": 2933,
+    "firstMs": 4067,
+    "totalMs": 4560,
     "tokens": {
       "input": 832,
-      "output": 237
+      "output": 236
     },
-    "cost": 0.0008421,
+    "cost": 0.0008396,
     "attempts": [
       {
         "n": 1,
-        "text": "{\"verdict\":\"apply\",\"fit_score\":90,\"summary\":\"Asha Rao is a strong match for this backend engineering position, meeting the mandatory experience and core technical stack requirements.\",\"min_years\":3,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Java / SpringBoot\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"Postgre SQL\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"},{\"skill\":\"Docker\",\"cv_quote\":\"Docker\"}],\"gaps\":[{\"skill\":\"Kubernetes\",\"job_quote\":\"Kubernets\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Backend Engineering position at Example Staffing. With 3 years of backend development experience, I have built a payments REST API in Spring Boot that serves 2 million requests a day and migrated a reporting service from MySQL to PostgreSQL, cutting query time by 60%. My technical skill set includes Java, Spring Boot, Python, SQL, PostgreSQL, Redis, Docker, and REST APIs, aligning well with your requirements. I am an immediate joiner and ready to contribute effectively to your team.\"}",
+        "text": "{\"verdict\":\"apply\",\"fit_score\":90,\"summary\":\"Asha Rao is a strong match for this backend engineering role, meeting the exact experience requirement and possessing key technical skills like Java, Spring Boot, and PostgreSQL.\",\"min_years\":3,\"work_mode\":\"remote\",\"strengths\":[{\"skill\":\"Java and Spring Boot\",\"cv_quote\":\"Built a payments REST API in Spring Boot\"},{\"skill\":\"PostgreSQL\",\"cv_quote\":\"Moved a reporting service from MySQL to PostgreSQL\"},{\"skill\":\"Docker\",\"cv_quote\":\"Docker\"}],\"gaps\":[{\"skill\":\"Kubernetes\",\"job_quote\":\"Kubernets\"}],\"cover_note\":\"Dear Hiring Manager, I am writing to express my interest in the Backend Engineering position at Example Staffing. With 3 years of experience as a backend developer, I have built a payments REST API in Spring Boot serving 2 million requests a day and successfully migrated a reporting service to PostgreSQL, cutting query time by 60%. My technical stack includes Java, Spring Boot, Python, SQL, PostgreSQL, Redis, and Docker. I am an immediate joiner and ready to contribute effectively to your remote team.\"}",
         "ok": true,
         "errors": [],
-        "firstMs": 2534,
-        "totalMs": 2933,
+        "firstMs": 4067,
+        "totalMs": 4560,
         "tokens": {
           "input": 832,
-          "output": 237
+          "output": 236
         }
       }
     ]

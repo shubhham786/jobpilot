@@ -28,14 +28,17 @@ To see a retry, tick **Break the first reply on purpose**. It damages the first 
 
 | Model | Success | Valid JSON, first try | Valid JSON, after retry | First text | Full reply | Cost per 1,000 reviews |
 | --- | --- | --- | --- | --- | --- | --- |
-| gemini-3.1-flash-lite | 12/12 (100%) | 12/12 (100%) | 12/12 (100%) | 2.1 s | 2.7 s | $0.74 |
-| gemini-3.5-flash-lite | 12/12 (100%) | 12/12 (100%) | 12/12 (100%) | 1.6 s | 2.0 s | $0.79 |
+| gemini-3.1-flash-lite (2 not run) | 34/34 (100%) | 32/34 (94%) | 34/34 (100%) | 5.2 s | 6.0 s | $0.86 |
+| gemini-3.5-flash-lite | 36/36 (100%) | 36/36 (100%) | 36/36 (100%) | 2.0 s | 2.5 s | $0.84 |
 
-12 made-up jobs, each run once per model on 25 Dec 2026. [Full table and definitions](results/benchmark.md), [raw replies](results/benchmark.json).
+12 made-up jobs, three rounds on 25 Dec 2026, so 36 reviews per model. [Full table and definitions](results/benchmark.md), [raw replies](results/benchmark.json).
 
-Both models got every task right, so this task set does not separate them on quality. Latency changes a lot from run to run, so treat small differences in time as noise. Gemini was also given the schema, which is a likely reason why no reply failed. The larger `gemini-3.8-flash` was too busy to test that day.
+- **Gemini 3.5 Flash-Lite** was valid on the first try every time.
+- **Gemini 3.1 Flash-Lite** failed the check twice on the first try. The one retry, with the error message, fixed both. Two more of its calls never finished within 60 seconds, so they are counted as "not run".
+- Both models got every finished task right, so this task set does not separate them on quality.
+- Speed depends on how busy Gemini is. The 3.1 model was unusually slow during this run, and the larger `gemini-3.8-flash` was too busy to test.
 
-Run it yourself on the **Compare models** tab, or put `GEMINI_API_KEY=your-key` in `.env` and run `node bench/run.mjs`. Run the tests with `node --test`.
+Run it yourself on the **Compare models** tab, or put `GEMINI_API_KEY=your-key` in `.env` and run `node bench/run.mjs 3` for three rounds. Run the tests with `node --test`.
 
 ### Privacy
 
